@@ -1,0 +1,39 @@
+{
+  "clean_all_49": {
+    "pages": 49,
+    "boxes": 763,
+    "vlm_37_cer": 0.0996,
+    "vlm_25_cer": 0.1921,
+    "vlm_matched_cer": 0.1756,
+    "stage1_cer": 0.0762,
+    "n02_vlm_25_cer": 0.3684,
+    "n02_stage1_cer": 0.1128
+  },
+  "clean_48_excl_N02_i260_p04": {
+    "pages": 48,
+    "boxes": 735,
+    "vlm_37_cer": 0.0967,
+    "vlm_25_cer": 0.1775,
+    "vlm_matched_cer": 0.1602,
+    "stage1_cer": 0.0791,
+    "n02_vlm_25_cer": 0.3368,
+    "n02_stage1_cer": 0.135
+  },
+  "clean_47_excl_both_N02_loops": {
+    "pages": 47,
+    "boxes": 713,
+    "vlm_37_cer": 0.0913,
+    "vlm_25_cer": 0.1688,
+    "vlm_matched_cer": 0.1509,
+    "stage1_cer": 0.0786,
+    "n02_vlm_25_cer": 0.3201,
+    "n02_stage1_cer": 0.1432
+  },
+  "raw_greedy_temp0_all_49": {
+    "pages": 49,
+    "boxes": 763,
+    "vlm_25_cer": 0.2015,
+    "vlm_matched_cer": 0.1816,
+    "n02_vlm_25_cer": 0.4072
+  }
+}

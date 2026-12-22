@@ -1,0 +1,26 @@
+issue_id	title_id	source_filename	issue_number	date_julian	edition	page_count	item_count	word_count	char_count	error_marker_count	trunc_marker_count	illegible_marker_count	pre_reform_char_count	slice_artifact_count	dup_block_count	local_path_stripped	repaired_in_tier1	scan_available	quality_tier	quality_flags
+kyiv1917-N02-19170310-i069	N02	N02_1917-03-10_Issue069.md	69	1917-03-10	regular	4	100	18087	137066	0	0	0	0	0	0	true	true	false	warn	dup_date_check
+kyiv1917-N02-19170310-i077	N02	N02_1917-03-10_Issue077.md	77	1917-03-10	regular	4	85	16422	125508	0	0	0	0	0	0	true	true	false	warn	dup_date_check,date_order_inversion
+kyiv1917-N02-19170613-i147	N02	N02_1917-06-13_Issue147.md	147	1917-06-13	morning	4	99	17258	130634	0	0	0	0	0	0	true	true	true	warn	date_order_inversion
+kyiv1917-N03-19170625-i073	N03	N03_1917-06-25_Issue073.md	73	1917-06-25	regular	4	95	13492	96612	0	0	15	0	0	0	true	true	false	warn	date_order_inversion
+kyiv1917-N03-19170814-i106	N03	N03_1917-08-14_Issue106.md	106	1917-08-14	regular	4	79	10424	74399	0	0	4	0	0	0	true	true	true	warn	date_order_inversion
+kyiv1917-N03-19170901-i126	N03	N03_1917-09-01_Issue126.md	126	1917-09-01	regular	8	158	18868	137680	0	0	16	0	0	0	true	true	true	warn	dup_date_check
+kyiv1917-N03-19170901-i127	N03	N03_1917-09-01_Issue127.md	127	1917-09-01	regular	4	54	10223	73319	0	0	4	0	0	0	true	true	true	warn	dup_date_check
+kyiv1917-N04-19171015-i135	N04	N04_1917-10-15_Issue135.md	135	1917-10-15	regular	4	45	6947	51548	0	0	2	0	0	0	true	true	true	warn	dup_date_check
+kyiv1917-N04-19171015-i138	N04	N04_1917-10-15_Issue138.md	138	1917-10-15	regular	2	20	3342	24937	0	0	0	0	0	0	true	true	false	warn	dup_date_check,date_order_inversion
+kyiv1917-N04-19171029-i000	N04	N04_1917-10-29_Issue000.md	0	1917-10-29	regular	2	11	3760	27913	0	0	0	0	0	0	true	true	false	warn	missing_issue_number
+kyiv1917-N04-19171101-i149	N04	N04_1917-11-01_Issue149.md	149	1917-11-01	regular	2	20	3081	22618	0	0	2	0	0	0	true	true	true	warn	dup_date_check
+kyiv1917-N04-19171101-i150	N04	N04_1917-11-01_Issue150.md	150	1917-11-01	regular	5	62	9186	67088	0	0	7	0	0	0	true	true	false	warn	dup_date_check
+kyiv1917-N05-19170424-i004	N05	N05_1917-04-24_Issue004.md	4	1917-04-24	regular	4	33	6367	46779	0	0	2	0	0	0	true	true	false	warn	date_order_inversion
+kyiv1917-N05-19170829-i119	N05	N05_1917-08-29_Issue119.md	119	1917-08-29	regular	4	26	6693	47571	0	0	3	0	0	0	true	true	false	warn	dup_date_check
+kyiv1917-N05-19170829-i120	N05	N05_1917-08-29_Issue120.md	120	1917-08-29	regular	4	41	6327	46010	0	0	5	0	0	0	true	true	false	warn	dup_date_check
+kyiv1917-N05-19170829-i121	N05	N05_1917-08-29_Issue121.md	121	1917-08-29	regular	4	34	6266	45708	0	0	0	0	0	0	true	true	false	warn	dup_date_check
+kyiv1917-N05-19171014-i159	N05	N05_1917-10-14_Issue159.md	159	1917-10-14	regular	4	34	6383	46691	0	0	0	0	0	0	true	true	true	warn	date_order_inversion
+kyiv1917-N05-19171015-i158	N05	N05_1917-10-15_Issue158.md	158	1917-10-15	regular	4	39	6397	47252	0	0	0	0	0	0	true	true	true	warn	dup_date_check
+kyiv1917-N05-19171015-i160	N05	N05_1917-10-15_Issue160.md	160	1917-10-15	regular	4	41	6302	45985	0	0	1	0	0	0	true	true	false	warn	dup_date_check
+kyiv1917-N05-19171026-i167	N05	N05_1917-10-26_Issue167.md	167	1917-10-26	regular	4	33	6011	44973	0	0	1	0	0	0	true	true	false	warn	dup_date_check
+kyiv1917-N05-19171026-i168	N05	N05_1917-10-26_Issue168.md	168	1917-10-26	regular	4	36	6335	47209	0	0	4	0	0	0	true	true	false	warn	dup_date_check
+kyiv1917-N05-19171028-i170	N05	N05_1917-10-28_Issue170.md	170	1917-10-28	regular	4	5	323	2472	0	0	0	0	0	0	true	true	false	warn	low_word_count
+kyiv1917-N05-1917XXXX-i005	N05	N05_1917-XX-XX_Issue005.md	5		regular	2	17	3625	26510	0	0	5	0	0	0	true	true	true	warn	undated_filename
+kyiv1917-N07-19170518-i025	N07	N07_1917-05-18_Issue025.md	25	1917-05-18	regular	4	20	4872	36827	0	0	1	0	0	0	true	true	true	warn	dup_date_check
+kyiv1917-N07-19170518-i026	N07	N07_1917-05-18_Issue026.md	26	1917-05-18	regular	4	31	5020	37020	0	0	4	0	0	0	true	true	true	warn	dup_date_check

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.rar
+*.sqlite*
+*.db
+*.env
+.env*
+*.pem
+*.key
+.venv/
+.DS_Store
+~$*
+output/n06_review/dependencies/
+Scans and Transcription/original_scans/
+Scans and Transcription/original_texts_prereform/
+Scans and Transcription/original_language/

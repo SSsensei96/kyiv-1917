@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>KyivPress1917-Tier2-Pipeline</Creator>
+    <Created>2026-12-03T18:40:19Z</Created>
+    <LastChange>2026-12-07T10:31:39Z</LastChange>
+    <Comments>page_id=kyiv1917-N05-19171022-i165-p04; verified=true</Comments>
+  </Metadata>
+  <Page imageFilename="kyiv1917-N05-19171022-i165-p04.jpg" imageWidth="1649" imageHeight="2400">
+    <ReadingOrder>
+      <OrderedGroup id="ro_main" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="kyiv1917-N05-19171022-i165-p04-r001"/>
+        <RegionRefIndexed index="1" regionRef="kyiv1917-N05-19171022-i165-p04-r002"/>
+        <RegionRefIndexed index="2" regionRef="kyiv1917-N05-19171022-i165-p04-r003"/>
+        <RegionRefIndexed index="3" regionRef="kyiv1917-N05-19171022-i165-p04-r004"/>
+        <RegionRefIndexed index="4" regionRef="kyiv1917-N05-19171022-i165-p04-r005"/>
+        <RegionRefIndexed index="5" regionRef="kyiv1917-N05-19171022-i165-p04-r006"/>
+        <RegionRefIndexed index="6" regionRef="kyiv1917-N05-19171022-i165-p04-r023"/>
+        <RegionRefIndexed index="7" regionRef="kyiv1917-N05-19171022-i165-p04-r007"/>
+        <RegionRefIndexed index="8" regionRef="kyiv1917-N05-19171022-i165-p04-r008"/>
+        <RegionRefIndexed index="9" regionRef="kyiv1917-N05-19171022-i165-p04-r009"/>
+        <RegionRefIndexed index="10" regionRef="kyiv1917-N05-19171022-i165-p04-r018"/>
+        <RegionRefIndexed index="11" regionRef="kyiv1917-N05-19171022-i165-p04-r021"/>
+        <RegionRefIndexed index="12" regionRef="kyiv1917-N05-19171022-i165-p04-r024"/>
+        <RegionRefIndexed index="13" regionRef="kyiv1917-N05-19171022-i165-p04-r010"/>
+        <RegionRefIndexed index="14" regionRef="kyiv1917-N05-19171022-i165-p04-r011"/>
+        <RegionRefIndexed index="15" regionRef="kyiv1917-N05-19171022-i165-p04-r017"/>
+        <RegionRefIndexed index="16" regionRef="kyiv1917-N05-19171022-i165-p04-r019"/>
+        <RegionRefIndexed index="17" regionRef="kyiv1917-N05-19171022-i165-p04-r012"/>
+        <RegionRefIndexed index="18" regionRef="kyiv1917-N05-19171022-i165-p04-r014"/>
+        <RegionRefIndexed index="19" regionRef="kyiv1917-N05-19171022-i165-p04-r015"/>
+        <RegionRefIndexed index="20" regionRef="kyiv1917-N05-19171022-i165-p04-r016"/>
+        <RegionRefIndexed index="21" regionRef="kyiv1917-N05-19171022-i165-p04-r020"/>
+        <RegionRefIndexed index="22" regionRef="kyiv1917-N05-19171022-i165-p04-r022"/>
+        <RegionRefIndexed index="23" regionRef="kyiv1917-N05-19171022-i165-p04-r025"/>
+        <RegionRefIndexed index="24" regionRef="kyiv1917-N05-19171022-i165-p04-r026"/>
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r001" type="masthead" custom="readingOrder {index:0;} structure {type:masthead;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="71,17 1583,17 1583,53 71,53"/>
+      <TextEquiv>
+        <Unicode>4    № 165    Робітнича Газета</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r002" type="telegram" custom="readingOrder {index:1;} structure {type:telegram;} item_id {value:kyiv1917-N05-19171022-i165-p04-a001;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="46,79 435,79 435,552 46,552"/>
+      <TextEquiv>
+        <Unicode>Телеграми
+
+Петроградського Телеграфного
+Агентства й ин.
+
+Повідомлення Ставки.
+
+Офіціально 21.
+
+Північний, західній, південно-західний і Руминський фронти. Перестрілка. В районі озера Вишневського відбувалось братання. На північ від Гусятина ми зробили вдалу розвідку, під час якої взято кілька бранців.
+
+Кавказський фронт. На пальмюрському напрямі на південний схід від Ерзінджана наші розвідчики розігнали кілька партій курдів.
+
+Балтійське море. Без перемін.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r003" type="telegram" custom="readingOrder {index:2;} structure {type:telegram;} item_id {value:kyiv1917-N05-19171022-i165-p04-a001;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="46,569 435,569 435,1152 46,1152"/>
+      <TextEquiv>
+        <Unicode>Захоплення фабрик.
+
+МОСКВА, 20. В деяких заводах, де відбуваються страйки, робітники починають переводити в життя оголошену вчора Р. Р. і С. Д. програму та захоплюють заводи. Сьогодні робітники захопили великий шкуряний завод Демена і Кº, бо власники заводу рішуче відмовилися вдоволити домагання робітників. Робітники прийшли в контору, заняли всі виходи та попрохали директора-роспорядчика покинути свій кабінет і віддати робітникам ключі від усіх віділів і складів. Директор—роспорядчик виповнив домагання робітників. Робітники з'организували варту; завод покищо не працює. Прийшли вістки про захоплення ще двох великих шкурятяних заводів. В Москву поступили донесення про захоплення деяких фабрик для оброблювання дерева — Ганзена, Юросова й инших. Взагалі захоплення приймають масовий характер, бо рух сей дістав ідейний підклад в резолюції Рад Роб. і Салд. Деп.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r004" type="telegram" custom="readingOrder {index:3;} structure {type:telegram;} item_id {value:kyiv1917-N05-19171022-i165-p04-a001;} part_index {value:3;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="49,1157 437,1157 437,1339 49,1339"/>
+      <TextEquiv>
+        <Unicode>Робляться м‘якші.
+
+ПЕТРОГРАД, 20. Міністр внутрішніх справ Нікітін дістав з Київа докладні донесення про діяльність української Центральної Ради. В звязку з сим, в колах Тимчасого Уряду надіються, що вдасться уникнути нових ускладнень в українській справі.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r005" type="telegram" custom="readingOrder {index:4;} structure {type:telegram;} item_id {value:kyiv1917-N05-19171022-i165-p04-a001;} part_index {value:4;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="49,1346 437,1346 437,1512 49,1512"/>
+      <TextEquiv>
+        <Unicode>Відкриття нового фінляндського сойму.
+
+ГЕЛЬСІНГФОРС, 20. Відкрився Фінляндський сойм. Тальманом обрано молодофіна Лундсона, віце-тальманами першим старофін Унгман, другим член аграрної партії Алькіо. Обрані склали вже присягу.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r006" type="telegram" custom="readingOrder {index:5;} structure {type:telegram;} item_id {value:kyiv1917-N05-19171022-i165-p04-a001;} part_index {value:5;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="48,1519 440,1519 440,2107 48,2107"/>
+      <TextEquiv>
+        <Unicode>Самостійна Литва.
+
+СТОКГОЛЬМ, 18. В розмові з кореспондентом агентства предсідатель Литовського конгресу в Стокгольмі заявив, що метою Стокгольмської наради було встановлено спільні точки погляду на політичне становище литовського народу. Ідея самостійности ніколи не переставала жити в Литовськім народі. З причини географічного положення Литва зараз дуже знищена. В сучасний мент політичні партії визнають, що відбудова Литви можлива лише при повній самостійности й признанню незалежности Литви. Стокгольмська Литовська конференція висловилася за скликання Литовських Установчих Зборів після очищення Литви від німецького війська, де литовці виявлять свою волю. Ми не сподіваємся, що ся воля склониться в бік Німеччини Що до договорів з Німеччиною, то конференція, виходячи з погляду, що при мирних умовах інтереси Литви в більшості спрямовані на з'їзд, не заперечує можливости договорних взаємин з Німеччиною, оскільки се не пошкодить самостійности й державному розвиткові.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r023" type="telegram" custom="readingOrder {index:6;} structure {type:telegram;} item_id {value:kyiv1917-N05-19171022-i165-p04-a001;} part_index {value:6;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="53,2112 444,2112 444,2357 53,2357"/>
+      <TextEquiv>
+        <Unicode>Настрій Петроградського гарнизону.
+
+ПЕТРОГРАД, 19. В Смольнім інституті відбулось закрите зібрання представників полкових і ротних комітетів Петроградського гарнизону, скликане по почину військового відділу Петроградської Ради. Збори були велелюдні. Були представники майже всіх військових частин, які стоять у Петрограді й околицях. Обмірковувано питання про відношення гарнизону до майбутнього виступу. Представ-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r007" type="telegram" custom="readingOrder {index:7;} structure {type:telegram;} item_id {value:kyiv1917-N05-19171022-i165-p04-a001;} part_index {value:7;} continuation {value:continues_from_prev;} article_group_id {value:;}">
+      <Coords points="442,72 828,72 828,751 442,751"/>
+      <TextEquiv>
+        <Unicode>ник ізмайлівського полку заявив, що салдати його частин відносяться неприхильно до Тимчасового Уряду та вірять лише Раді; на перший заклик її вони негайно виступлять. Але поки що вони не мають наміру виступать. Представник гвардії єгерського полку в свойому докладі зазначив, що вони виступлять тоді, коли вийде приказ від Петроградської Ради. Єгери виступлять организовано та поставлять домагання, щоби уряд негайно пійшов геть, і владу передав Радам Деп. Представник Московського полку заявив, що полк довіряє тільки Петроградській Раді. Делегат гренадерського полку заявив, що вчора у них в полку відбувся мітинг, який висловив протест проти угоди з буржуазією та поставив домагання негайної зміни союзних договорів і запропонування перемир'я всім воюючим народам. Полк виступить тільки на заклик з'їзду Рад. В такому змислі висловились і представники полків волинського, павловського й инших. Павловський полк додав ще, що він не знає ні Тимчасового Уряду, ні Центр. Ком. Рад Деп. Представник кексгольмського полку оголосив резолюцію салдатів з домаганням негайного скликання з'їзду Рад, який би поклав кинець політиці угодовій Центр. Ком. Так говорили ще й инші представники частин з Петрограду й околиці.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r008" type="telegram" custom="readingOrder {index:8;} structure {type:telegram;} item_id {value:kyiv1917-N05-19171022-i165-p04-a001;} part_index {value:8;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="444,751 829,751 829,977 444,977"/>
+      <TextEquiv>
+        <Unicode>Запитання кадетів в українській справі.
+
+ПЕТРОГРАД, 19. Партія кадетів вносить в передпарламент запитання в українській справі. Воно відноситься до діяльности проводарів Генерального Секретаріату, які, на гадку кадетів, ведуть політику, спрямовану до підриву державної єдности Росії та верховних прав Всеросійських Установчих Зборів.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r009" type="telegram" custom="readingOrder {index:9;} structure {type:telegram;} item_id {value:kyiv1917-N05-19171022-i165-p04-a001;} part_index {value:9;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="444,982 831,982 831,1188 444,1188"/>
+      <TextEquiv>
+        <Unicode>Демократизація Австрії.
+
+ЛОНДОН, 18. Відповідаючи в палаті громад на запитання Бокстана про внутрішні зміни в Австро-Угорщині, Болгарії й Туреччині, Бальфур признав, що дійсно в Австро-Угорщині відбуваються переміни демократичного напрямку, але рішуче відмовився від виступу з офіціальною заявою з сього приводу.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r018" type="telegram" custom="readingOrder {index:10;} structure {type:telegram;} item_id {value:kyiv1917-N05-19171022-i165-p04-a002;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="444,1234 829,1234 829,1716 444,1716"/>
+      <TextEquiv>
+        <Unicode>До виборів в Уст. Збори
+
+Виборчі списки на Полтавщині.
+
+Заявлено 19 списків. До 16 жовтня опубліковано 11: Поалей - Ціон 3 канд ; Ідіше Фолкспартейн 8; хліборобів-власників 13; укр. Сел. Спілки і укр. соц.-рев. 8; народньої свободи 18; Р. С.-Д. Р. П. (большевиків) 20 Рада селян Сміли 14; євр. нац. виборчий ком. 6; трудової нар.-соц. партії й діячів укр. кооперації 14; об'єдн. євр. робітничої партії С. С. і Є. С. 4; укр. С.-Д. Р. П. 19; єврейський список 1; укр. партія соц -фед. 13; об'єдн орг. Р. С.-Д. Р. П., Бунд, Польське об'єднання 17; укр. партія с.-р. і рос. с.-р. 23; блок українських нац.-республ. груп й організзцій 6; два списка без назви, по одному кандидату в кожному.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r021" type="telegram" custom="readingOrder {index:11;} structure {type:telegram;} item_id {value:kyiv1917-N05-19171022-i165-p04-a002;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="445,1721 834,1721 834,2076 445,2076"/>
+      <TextEquiv>
+        <Unicode>Петроградські списки.
+
+Заявлено 30 списків. Прийнято до опубликовання 11; одкинуто 11; виправляється 8, з чого буде виправлено мабуть лише 4. Прийняті слідуючі списки: 1) Р. С.-Д. Р. П. і Бунду 12 особ; 2) євр. нац. виборчого комітету 5; 3) євр. народницької партії 9; 4) краєвий польський 14; 5) кадетів і безпартійних хліборобів 15; 6) соц.-рев. і Сел. Деп. Салд. Півд.-Зах. фронту 15; 7) укр. соц.-фед. 8; євр. громадських діячів 1; 9) Поалей Ціон 3; 10) об'єдн. євр. соц. роб. партії 5; 11) укр. соц.-рев. з Волинською Радою Сел. Деп. 14.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r024" type="article" custom="readingOrder {index:12;} structure {type:article;} item_id {value:kyiv1917-N05-19171022-i165-p04-a003;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="447,2098 838,2098 838,2359 447,2359"/>
+      <TextEquiv>
+        <Unicode>З робітничого життя
+
+До забастовки на Київському єпархіальному свічному заводі.
+
+Забастовка на заводі тяглась всього три дні і закінчилась повною перемогою організації робітників і служащих. Свящ. Терравського, який був причиною всього злого на заводі, викинуто зі складу Управління, і саме Управління повідомило</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r010" type="article" custom="readingOrder {index:13;} structure {type:article;} item_id {value:kyiv1917-N05-19171022-i165-p04-a003;} part_index {value:2;} continuation {value:continues_from_prev;} article_group_id {value:;}">
+      <Coords points="834,72 1220,72 1220,430 834,430"/>
+      <TextEquiv>
+        <Unicode>Комітет, що Терравський передав уже всі свої обов'язки новим членам Управління, зовсім виїхав з завода і більше ніякого відношення до завода не матиме. Одержавши таке повідомлення і перевіривши його, Комітет постановив припинить забастову і з ранку 19 жовтня приступить до роботи.
+
+Здихавшись ворога і вільніше зітхнувши, жваво взялись товариші до роботи, а щоб хоть трохи надолужить пропущене, по проханню оновленого Управління, згодились навіть зробить позачергову вечірню роботу. Це сьдчить, що Заводський Комітет з організацією йдуть тільки по шляху справедивости.
+
+Страйкарь.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r011" type="article" custom="readingOrder {index:14;} structure {type:article;} item_id {value:kyiv1917-N05-19171022-i165-p04-a004;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="838,451 1225,451 1225,1152 838,1152"/>
+      <TextEquiv>
+        <Unicode>Арсенальні справи.
+
+Позавчора від воєнного міністра у комітет Київського арсеналу надійшла телєграма, де він наказує, щоб інженер Зиков передав посаду начальника арсенала старшому чином підполковникові Полько, Полько передасть посаду новому начальникові Михайлову, котрого арсенальні робітники не хотять. Михайлов разом з Дєгтеревом, скинутим революцією начальником арсеналу, виїздять у Київі. Військовий міністр на випадок непослуху „законові і наказам Тимчасового Уряду“ загрожує закриттям арсеналу.
+
+На цю телеграму голови рад Роб. і Салд. Депутатів відповіли:
+
+„Призначення Михайлова начальником арсеналу проти тієї згоди, що відбулась між військовим комісаром Кирієнком, начальником київської військової округи та робітниками загрожує заколотом. Погроза закрити арсенал — значить зробити 4000 безробітних, що нині недопустиме. Ради вважають необхідним залишити Зикова і арсенала ніяким чином не закривати. Коли військової продукції непотрібно, треба його перевести на мирну. Просимо строчної відповіді.
+
+Пятаков, Григорьєв“.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r017" type="service" custom="readingOrder {index:15;} structure {type:service;} item_id {value:kyiv1917-N05-19171022-i165-p04-a004;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="838,1176 1227,1176 1227,1294 838,1294"/>
+      <TextEquiv>
+        <Unicode>Від редакції.
+
+Вчорашній суботній номер „Р. Г.“ не міг бути випущеній через перешкоди техничного характеру.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r019" type="chronicle" custom="readingOrder {index:16;} structure {type:chronicle;} item_id {value:kyiv1917-N05-19171022-i165-p04-a005;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="838,1325 1233,1325 1233,1849 838,1849"/>
+      <TextEquiv>
+        <Unicode>Хроніка
+
+♦♦ Роковини смерти М. В. Лисенка. 24 жовтня у вівторок сповняються роковини смерти М. В. Лисенка; в сей час йому би сповнилось 75 літ від роду. Занять в школі в сей день не буде.
+
+♦♦ Від товариства „Просвіти“ у Київі В неділю, 22 жовтня, в 6 годин вечора, в 16-ій аудіторії Вищих Жіноч. Курсів має читатись для народа лекція д. Булгака на тему: „Який буває державний лад і якого державного ладу домагаються Українці“.
+
+♦♦ Лекції на Караваївці. У неділю 22 жовтня в Караваївському Робітничому Клюбі Освіта (Караваїв. Ніжинська 23) буде прочитано дві лекції — т. Н. — Як жив Український народ и т. О. Кравченко — Українські Установчі Збори.
+Початок лекцій о 4 год. дня.
+
+♦♦ Ранок для дітей. Т-во „Просвіта“ Ім. Шевченка у Київі улаштоє в не-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r012" type="chronicle" custom="readingOrder {index:17;} structure {type:chronicle;} item_id {value:kyiv1917-N05-19171022-i165-p04-a005;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1224,72 1609,72 1609,619 1224,619"/>
+      <TextEquiv>
+        <Unicode>ділю 22-го жовтня о 12 год. дня в помешканні Народньої Аудіторії (Бульварно-Кудрявська 26) безплатни ранок для дітей, на якому буде прочитана біографія Т. Шевченка (з чарівним лихтарем).
+
+В концертному відділі приймуть участь діти (хор і декламація) трудових захистків Т-ва „Юг Росіі“.
+
+◆◆ Київська Губерніяльна Українська Рада скликає на 28, 29 і 30 жовтня ІІІ-й Український Національний З'їзд Київської Губернії.
+
+Намічені такі доклади:
+1) Доклад про діяльність Київськ. Губерн. Укр. Ради.
+2) Доклад про Всеукраїнські Установчі Збори.
+3) Важнійші події на Україні за час від послідних зборів.
+4) Доклади з місць.
+5) Партії і політичні групи на Україні.
+6) Українські Установчі Збори.
+7) Діяльність Генер. Секретаріяту.
+8) Харчова справа на Київщині.
+9) Земельна справа на Київщині.
+10) Вільне козацтво.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r014" type="advertisement" custom="readingOrder {index:18;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1229,617 1614,617 1614,852 1229,852"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r015" type="service" custom="readingOrder {index:19;} structure {type:service;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1230,859 1616,859 1616,914 1230,914"/>
+      <TextEquiv>
+        <Unicode>РЕДАГУЄ КОМІТЕТ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r016" type="advertisement" custom="readingOrder {index:20;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1232,922 1618,922 1618,1176 1232,1176"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r020" type="advertisement" custom="readingOrder {index:21;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1237,1178 1623,1178 1623,1850 1237,1850"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r022" type="advertisement" custom="readingOrder {index:22;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="846,1848 1623,1848 1623,2021 846,2021"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r025" type="advertisement" custom="readingOrder {index:23;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="846,2018 1623,2018 1623,2362 846,2362"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N05-19171022-i165-p04-r026" type="service" custom="readingOrder {index:24;} structure {type:service;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="541,2362 1131,2362 1131,2388 541,2388"/>
+      <TextEquiv>
+        <Unicode>Друкарця «С. В. КУЛЬЖЕНКО», Київ, Пушкинська, 4. Друкарця</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

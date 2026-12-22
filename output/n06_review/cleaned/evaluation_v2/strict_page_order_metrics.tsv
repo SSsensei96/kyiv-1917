@@ -1,0 +1,7 @@
+system	description	strict_page_cer_micro	strict_page_cer_macro	strict_page_cer_word_wt	strict_page_wer_micro	strict_page_wer_macro	page_bow_recall_micro	page_bow_recall_macro	page_bow_f1_micro	page_bow_f1_macro
+tess_box	Tesseract 5, oracle boxes (orus/ukr+orus, 2x, --psm 6)	0.1363	0.1189	0.1529	0.4739	0.4259	0.6567	0.6985	0.6381	0.6819
+tess_page	Tesseract 5, full page (orus/ukr+orus, ad-masked, --psm 1)	0.4802	0.4270	0.5374	0.7371	0.6706	0.5012	0.5773	0.5175	0.5805
+vlm_37	Whole-Page VLM — Uniform gemini-3.7-flash (49 pages)	0.1300	0.1045	0.1580	0.2101	0.1751	0.8811	0.9060	0.8831	0.9062
+vlm_25	Whole-Page VLM — Uniform gemini-2.5-flash (49 pages)	0.2649	0.2239	0.3107	0.4059	0.3551	0.7532	0.7957	0.7764	0.8100
+vlm_matched	Whole-Page VLM — Title-Matched (N01:3.8, N06:3.7, else 2.5)	0.2499	0.2092	0.2966	0.3720	0.3209	0.7841	0.8244	0.8048	0.8366
+stage1	Pipeline Stage-1 Pre-Reform Slices (processed/prereform/)	0.5380	0.4377	0.6568	0.6711	0.5561	0.9237	0.9237	0.8494	0.8693

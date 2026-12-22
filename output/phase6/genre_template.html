@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>Kyiv 1917 · Genre review</title>
+<style>
+body{background:#f6f4ee;color:#132f40;font:16px/1.55 "Segoe UI",sans-serif;margin:auto;max-width:1200px;padding:22px}h1{margin:0;font: bold 32px Georgia}main{display:grid;grid-template-columns:1fr 350px;gap:28px}article{padding:28px;background:white;white-space:pre-wrap;font:20px/1.6 Georgia;overflow-wrap:anywhere}aside{position:sticky;top:15px;align-self:start}button,select,textarea,input{font:inherit;color:inherit;padding:6px;border:1px solid #abc;border-radius:4px}button{background:white;cursor:pointer}button:hover{background:#dfede8}#save{background:#006360;color:white}textarea,select{box-sizing:border-box;width:100%}header{display:flex;gap:12px;flex-wrap:wrap;align-items:center}progress{width:100%;accent-color:#006360}label{display:block;margin:9px 0}#msg{color:#8f3500}summary{cursor:pointer;font-weight:bold}@media(max-width:750px){main{display:block}aside{position:static}}
+</style>
+<header><h1>Kyiv 1917 · Genre review</h1><button id="download">Export decisions</button><button id="load">Import decisions</button><input type="file" id="file" hidden accept=".json"></header>
+<p id="msg">Use Save & next to record a decision. Export a copy before closing. Keep the answer key closed.</p>
+<progress max="600" id="bar"></progress>
+<p><button id="prev">Previous</button> <input id="jump" type="number" min="1" max="600" style="width:70px"> <button id="go">Go</button> <button id="next">Next</button> <button id="open">Next unreviewed</button> <span id="meta"></span></p>
+<main><article id="text"></article><aside>
+<label>Primary genre<select id="genre"><option value="">Choose a label</option></select></label>
+<label><input id="mixed" type="checkbox"> Multiple genres</label>
+<label><input id="boundary" type="checkbox"> Broken or merged boundaries</label>
+<label><input id="uncertain" type="checkbox"> Uncertain reading</label>
+<textarea id="notes" rows="3" placeholder="Evidence or alternative label"></textarea>
+<button id="save">Save & next</button>
+<details open><summary>Decision guide</summary>
+Use the main communicative purpose. Choose uncertain if no dominant genre is defensible. Mark boundary problems separately.
+<ul><li>Article — editorial, essay or sustained report.</li><li>Telegram — telegraphic dispatch with wire or agency cues.</li><li>Chronicle — brief news or a digest of local events.</li><li>Advertisement — promotion, classified or paid notice.</li><li>Obituary — death, funeral or memorial notice.</li><li>Service — publishing details, subscription or administrative instructions.</li><li>Masthead — title, issue, date or running head.</li></ul>
+</details></aside></main>
+<script>
+const records=SAMPLE_DATA, version='SAMPLE_VERSION', key='kyiv-genre-'+version, el=id=>document.getElementById(id);
+const labels=['article','telegram','chronicle','advertisement','obituary','service','masthead','uncertain'];
+for(const l of labels)el('genre').add(new Option(l,l));
+let answers={}, index=0, dirty=false;
+try{answers=JSON.parse(localStorage.getItem(key)||'{}')}catch{}
+function persist(){try{localStorage.setItem(key,JSON.stringify(answers))}catch{el('msg').textContent='Browser storage unavailable. Export decisions regularly.'}}
+function move(i){
+ if(dirty&&!confirm('Discard the unsaved changes to this record?'))return;
+ index=(i+records.length)%records.length;dirty=false;
+ const r=records[index],a=answers[r.code]||{};
+ el('jump').value=index+1;el('bar').value=Object.keys(answers).length;
+ el('meta').textContent=[r.code,r.title,r.date,el('bar').value+' / 600 saved'].join(' · ');
+ el('text').textContent=r.text;el('genre').value=a.genre||'';el('notes').value=a.notes||'';
+ for(const id of ['mixed','boundary','uncertain'])el(id).checked=!!a[id];
+ window.scrollTo(0,0)
+}
+document.querySelector('aside').oninput=()=>dirty=true;
+function pending(){for(let n=1;n<=600;n++){let i=(index+n)%600;if(!answers[records[i].code])return move(i)}move(index);el('msg').textContent='All records saved. Export your decisions.'}
+el('save').onclick=()=>{
+ const genre=el('genre').value;if(!genre)return alert('Choose a genre or uncertain.');
+ answers[records[index].code]={genre,mixed:el('mixed').checked,boundary:el('boundary').checked,uncertain:el('uncertain').checked||genre==='uncertain',notes:el('notes').value};
+ dirty=false;persist();pending()
+};
+el('prev').onclick=()=>move(index-1);el('next').onclick=()=>move(index+1);el('open').onclick=pending;
+el('go').onclick=()=>{if(el('jump').value&&el('jump').checkValidity())move(Number(el('jump').value)-1)};
+el('download').onclick=()=>{
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify({version,answers},null,2)],{type:'application/json'}));link.download='genre_'+version+'_'+Object.keys(answers).length+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1500)
+};
+el('load').onclick=()=>el('file').click();
+el('file').onchange=async e=>{
+ try{const x=JSON.parse(await e.target.files[0].text());if(x.version!==version||!x.answers||!Object.entries(x.answers).every(([id,v])=>records.some(r=>r.code===id)&&labels.includes(v.genre)))throw Error();
+ if(confirm('Replace current local decisions with '+Object.keys(x.answers).length+' imported decisions?')){answers=x.answers;dirty=false;persist();move(0)}
+ }catch{alert('Invalid file or incompatible sample.')}e.target.value=''
+};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}};
+move(Math.max(0,records.findIndex(r=>!answers[r.code])));
+</script></html>

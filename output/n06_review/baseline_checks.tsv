@@ -1,0 +1,13 @@
+file	baseline_matches_archive
+box_cer_quantiles.tsv	True
+box_level_scores.tsv	True
+by_genre_box_metrics.tsv	True
+by_provenance_metrics.tsv	True
+by_title_metrics.tsv	True
+chunk_size_sensitivity.tsv	True
+dedup_sample_50_audit.tsv	True
+page_extra_text.tsv	True
+per_page_metrics.tsv	True
+stage1_missed_boxes_audit.tsv	True
+strict_page_order_metrics.tsv	True
+summary_systems.tsv	True

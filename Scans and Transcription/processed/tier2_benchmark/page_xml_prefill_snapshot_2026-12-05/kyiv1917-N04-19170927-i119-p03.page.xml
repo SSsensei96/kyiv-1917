@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>KyivPress1917-Tier2-Pipeline</Creator>
+    <Created>2026-12-03T18:40:17Z</Created>
+    <LastChange>2026-12-04T15:02:49Z</LastChange>
+    <Comments>page_id=kyiv1917-N04-19170927-i119-p03; verified=false</Comments>
+  </Metadata>
+  <Page imageFilename="kyiv1917-N04-19170927-i119-p03.jpg" imageWidth="1600" imageHeight="2400">
+    <ReadingOrder>
+      <OrderedGroup id="ro_main" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="kyiv1917-N04-19170927-i119-p03-r001"/>
+        <RegionRefIndexed index="1" regionRef="kyiv1917-N04-19170927-i119-p03-r002"/>
+        <RegionRefIndexed index="2" regionRef="kyiv1917-N04-19170927-i119-p03-r003"/>
+        <RegionRefIndexed index="3" regionRef="kyiv1917-N04-19170927-i119-p03-r004"/>
+        <RegionRefIndexed index="4" regionRef="kyiv1917-N04-19170927-i119-p03-r005"/>
+        <RegionRefIndexed index="5" regionRef="kyiv1917-N04-19170927-i119-p03-r006"/>
+        <RegionRefIndexed index="6" regionRef="kyiv1917-N04-19170927-i119-p03-r007"/>
+        <RegionRefIndexed index="7" regionRef="kyiv1917-N04-19170927-i119-p03-r008"/>
+        <RegionRefIndexed index="8" regionRef="kyiv1917-N04-19170927-i119-p03-r009"/>
+        <RegionRefIndexed index="9" regionRef="kyiv1917-N04-19170927-i119-p03-r010"/>
+        <RegionRefIndexed index="10" regionRef="kyiv1917-N04-19170927-i119-p03-r011"/>
+        <RegionRefIndexed index="11" regionRef="kyiv1917-N04-19170927-i119-p03-r012"/>
+        <RegionRefIndexed index="12" regionRef="kyiv1917-N04-19170927-i119-p03-r013"/>
+        <RegionRefIndexed index="13" regionRef="kyiv1917-N04-19170927-i119-p03-r014"/>
+        <RegionRefIndexed index="14" regionRef="kyiv1917-N04-19170927-i119-p03-r015"/>
+        <RegionRefIndexed index="15" regionRef="kyiv1917-N04-19170927-i119-p03-r016"/>
+        <RegionRefIndexed index="16" regionRef="kyiv1917-N04-19170927-i119-p03-r017"/>
+        <RegionRefIndexed index="17" regionRef="kyiv1917-N04-19170927-i119-p03-r018"/>
+        <RegionRefIndexed index="18" regionRef="kyiv1917-N04-19170927-i119-p03-r019"/>
+        <RegionRefIndexed index="19" regionRef="kyiv1917-N04-19170927-i119-p03-r020"/>
+        <RegionRefIndexed index="20" regionRef="kyiv1917-N04-19170927-i119-p03-r021"/>
+        <RegionRefIndexed index="21" regionRef="kyiv1917-N04-19170927-i119-p03-r022"/>
+        <RegionRefIndexed index="22" regionRef="kyiv1917-N04-19170927-i119-p03-r023"/>
+        <RegionRefIndexed index="23" regionRef="kyiv1917-N04-19170927-i119-p03-r024"/>
+        <RegionRefIndexed index="24" regionRef="kyiv1917-N04-19170927-i119-p03-r025"/>
+        <RegionRefIndexed index="25" regionRef="kyiv1917-N04-19170927-i119-p03-r026"/>
+        <RegionRefIndexed index="26" regionRef="kyiv1917-N04-19170927-i119-p03-r027"/>
+        <RegionRefIndexed index="27" regionRef="kyiv1917-N04-19170927-i119-p03-r028"/>
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r001" type="masthead" custom="readingOrder {index:0;} structure {type:masthead;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="136,65 1054,65 1054,103 136,103"/>
+      <TextEquiv>
+        <Unicode>№ 119 НАРОДНЯ ВОЛЯ</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r002" type="article" custom="readingOrder {index:1;} structure {type:article;} item_id {value:kyiv1917-N04-19170927-i119-p03-a002;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="85,118 450,118 450,727 85,727"/>
+      <TextEquiv>
+        <Unicode>Засідання „Малої Ради“.
+
+На вчорашньому засіданні „Малої Ради“ виступали з докладами делегати „Центральної Ради“ на демократичну нараду в Петрограді.
+
+Перший виступив Порш, який розказав про те, як неприхильно російська демократія однеслася до українських домагань.
+
+Делегат Шаповал розказуючи про свої вражіння сказав:
+
+„Я маю таке вражіння, що певний гурток людей, зложений з Керенського, Чхеїдзе, Церетелі, Дана, Гоца і других, який досі правив Росією, скликав демократичну нараду не на те, щоб витворити власть оперту на демократії, а лише для того, щоб скористуватись повагою демократії для проведення думок свого гуртка.
+
+Вони одірвані од демократії не мають твердого ґрунту під ногами, а про те не хотять задовольнити справедливих вимог народів, не хотять іти разом з усіма народами.
+
+Особливе до українців вони ставляться так вороже, що на промову нашого представника кричали:
+
+„В Якутський край його“!
+
+Демократична нарада каже Шаповал— дала нам добру науку, чого ми можемо сподіватись од російської демократії в установчих зборах.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r003" type="article" custom="readingOrder {index:2;} structure {type:article;} item_id {value:kyiv1917-N04-19170927-i119-p03-a002;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="85,730 443,730 443,847 85,847"/>
+      <TextEquiv>
+        <Unicode>Деклярація Генер. Секретаріяту.
+
+Генер. Секретаріят мав оголосити вчора на засіданні Малої Ради свою деклярацію, але відложив її оголошення до пятниці 29 вересня ср.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r004" type="article" custom="readingOrder {index:3;} structure {type:article;} item_id {value:kyiv1917-N04-19170927-i119-p03-a002;} part_index {value:3;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="82,859 442,859 442,1207 82,1207"/>
+      <TextEquiv>
+        <Unicode>Хто сіє темноту.
+
+В Погребищах, на Київщині ще в червні розпочались для дорослих-неграмотних вечірні курси. Заходами місцевого Виконавчого Комітету відчинились також українські вчительські курси. Спершу всі до цієї культурної праці ставились немов-би прихильно, але швидко противники українства, в особі місцевих приходських священників, підняли голову і почали вести протиукраїнську агітацію. Священники вживали всяких заходів: насміхались. над учнями, а потім стали одверто в церкві говорити, що воля, земля, все те, про що говорять на курсах дурниця. Свящ. Лебедович, записуючи дітей до сільської школи, доводив їх часто до сліз, примушуючи говорити великоруською мовою.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r005" type="chronicle" custom="readingOrder {index:4;} structure {type:chronicle;} item_id {value:kyiv1917-N04-19170927-i119-p03-a002;} part_index {value:4;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="78,1229 438,1229 438,1651 78,1651"/>
+      <TextEquiv>
+        <Unicode>Французська воєнно-санітарна місія у Київі.
+
+Вчора ми вже повідомляли, що до Київа прибув представник французького правительтва, генерал Нієсел, командуючий французькими силами на нашому фронті, який разом з своїми співробітниками — воєнним аташе при арміях південно-західного фронту ген. Табулі і начальником санітарної части французького війська ген. Крессеном завітали до Центрального Секретаріяту з візітом.
+
+Вчора ген. Нієсел перебував з візітами — у голови Центральної Ради М. Грушевського, генеральних секретарів і кількох відомих українських політичних діячів.
+
+В помешканні Маріїньскої общини і в домі командуючою округою одкриті францувські воєнні госпіталі.
+
+На святі одкриття були присутніми представники центральної Ради і Генерального Секретаріяту.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r006" type="advertisement" custom="readingOrder {index:5;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="77,1675 435,1675 435,1973 77,1973"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r007" type="advertisement" custom="readingOrder {index:6;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="70,1985 434,1985 434,2311 70,2311"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r008" type="article" custom="readingOrder {index:7;} structure {type:article;} item_id {value:kyiv1917-N04-19170927-i119-p03-a002;} part_index {value:5;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="464,115 826,115 826,384 464,384"/>
+      <TextEquiv>
+        <Unicode>яльних агрономічних організацій на Украні, великих с.-г. товариств, кооперативних установ та агрономічних інстітутів і факультетів.
+
+Прохають надсилати доклади до програму З'їзду, подавати заяви про бажання брати участь в З'їзді і звертатися за всякими вказівками і поясненнями по адресі: Київ, Хрещатик, 38 Генеральній Секретаріят по Земельних Справах, Організаційний Комітет З'їзду.
+
+Комітет прохає присилати доклади як на украінській мові, так і на російській, — як для кого зручніше.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r009" type="article" custom="readingOrder {index:8;} structure {type:article;} item_id {value:kyiv1917-N04-19170927-i119-p03-a003;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="453,403 816,403 816,1212 453,1212"/>
+      <TextEquiv>
+        <Unicode>Українізація війська в Одесі.
+(Од власного кореспондента).
+
+Невиразне становище, в якому опинилась справа українізації військових частин, дається в знаки і артілерійським батареям нашим, які й до сього часу не мають в цій справі нічого певного. Вже давно складено ними відповідного протокола про українізацію, давно ці протоколи і Одеською військовою Радою і вищим начальством надіслано по інстанціям, а справа з місця не рушилася. А про те батареї весь час домагаються затвердженя офіціяльним шляхом за ними назви „українських батарей“. З цим непевним становищем справи довелося розбиратися і Одеській Раді, яка на останніх своїх зборах постановила надати батареям назву „українських“ і форму убрання, яку комітети батарей самі виробили, а Рада затвердила. Але, щоб надати цим своїм постановам силу законности, звернулась телеграмою до військового міністра про згоду на ці її постанови.
+
+Відповіді ще й досі немає, та мабудь скоро і не буде, вважаючи на сучасне становище центрального уряду, який завжде дуже „обтяжений“ роботою, а особливо, коли це стосується справ українських. Всього зараз маємо 14 батарей, які визнали себе українськими і домагаються офіціяльного затвердження.
+
+Не має підстав думати, щоб вони задовольнилися тими відповідями, які дає начальство, що, мовляв, українським частинам не буде надано назви „українських“, а тим паче „самочинно“ цю назву принявшим, — дуже вже велике бажання у салдат-українців організуватися у свої власні частини і зробити їх справді військом українського народу. Дивно тілько, що центральний уряд дуже цією справою легковажить.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r010" type="chronicle" custom="readingOrder {index:9;} structure {type:chronicle;} item_id {value:kyiv1917-N04-19170927-i119-p03-a004;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="451,1229 808,1229 808,1447 451,1447"/>
+      <TextEquiv>
+        <Unicode>Вибори до повітового і волосного земства.
+
+10 вересня в Кременчузі, на Полтавщині одбулись вибори гласних до повітового земства. По округах виборчих боролись скрізь два списки № 1—Селянської Спілки і № 2—Хліборобів собствеників. З 52 гласних на повіт Селянська Спілка провела 49, а хлібороби—3.
+Волосні гласні — всі від „Спілки“.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r011" type="chronicle" custom="readingOrder {index:10;} structure {type:chronicle;} item_id {value:kyiv1917-N04-19170927-i119-p03-a005;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="446,1462 808,1462 808,1656 446,1656"/>
+      <TextEquiv>
+        <Unicode>Вибори до волосного земства.
+
+9-го вересня відбулись загальні вибори в Боришпільське (на Полтавщині) волосне земство. Боролись шість списків: 1. „Блок Селянської Спілки, 2. блок об'єднаних соціялістів, 3. шкільні вчителі, 4. залізнодорожники, 5. євреї, 6. дрібні власники. Перший список одержав 22 міста; другий — 6; п'ятий — 5. Останні списки не одержали нічого.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r012" type="advertisement" custom="readingOrder {index:11;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="446,1673 803,1673 803,1879 446,1879"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r013" type="advertisement" custom="readingOrder {index:12;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="445,1891 803,1891 803,2098 445,2098"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r014" type="article" custom="readingOrder {index:13;} structure {type:article;} item_id {value:kyiv1917-N04-19170927-i119-p03-a008;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="445,2110 803,2110 803,2311 445,2311"/>
+      <TextEquiv>
+        <Unicode>Селянські з'їзди.
+
+В с. Краснополі, Катеринославського п. одбулись збори селян. На зборах було 721 душа. Усі селяне одноголосно постановили признавати найвищим урядом на Україні Центральну Раду і Генеральний Секретаріят.
+
+В с. Романково, Катеринославського п. селяне в числі 800 душ постановили вимагати включення Катеринославщини</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r015" type="article" custom="readingOrder {index:14;} structure {type:article;} item_id {value:kyiv1917-N04-19170927-i119-p03-a008;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="842,120 1203,120 1203,245 842,245"/>
+      <TextEquiv>
+        <Unicode>в межі автономної України. Селяне постановили признавати над собою власть тільки Центральної Ради; постанови ж Тимчасового Правительства виконувати тільки після того, як вони будуть затвержені Центральною Радою.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r016" type="chronicle" custom="readingOrder {index:15;} structure {type:chronicle;} item_id {value:kyiv1917-N04-19170927-i119-p03-a009;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="834,274 1198,274 1198,799 834,799"/>
+      <TextEquiv>
+        <Unicode>У Київі.
+
+Украінські народні школи у Київі.
+
+У Київі одкрилось 16 народніх українських шкіл. Школи містяться в тих будинках, де й руські, або ж в осібних переважно приватних хатах. Хазяйство та управління шкіл незалежні од руських. До шкіл записалося більш 700 дітей. Адреси шкіл такі:
+
+Школа № 1—Олександрівська ул. № 9.  
+” ” 4—Фроловська ” ” 1.  
+” ” 5—Жилянська ” ” 38.  
+” ” 6—Вишгородська ” ” 15.  
+” ” 13—В.-Дорогожицька ” ” 8.  
+” ” 14—Троїцька пл. ” 2.  
+” ” 22—Печерська ул. ” 4.  
+” ” 23—Фундукліївська ” ” 51.  
+” ” 30—Ярининська ” ” 6.  
+” ” 31—Троїцька площ. ” 2.  
+” ” 42—Константинов. ул. ” 62.  
+” ” 49—Святославська ул. № 11-а  
+” ” 50—Львівська ” ” 18.  
+” ” 54—ріг Предсл. і Либедсько-Володим. ул. № 30—9-а  
+” ” 55—Соломян., Нова ул. № 18.  
+” ” 74—Жилянська ” ” 113.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r017" type="chronicle" custom="readingOrder {index:16;} structure {type:chronicle;} item_id {value:kyiv1917-N04-19170927-i119-p03-a009;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="827,802 1184,802 1184,938 827,938"/>
+      <TextEquiv>
+        <Unicode>Українізація військових шкіл. В перших числах жовтня буде українізована II військова школа прапорщиків. Поки що буде тільки II рота, а коли юнкери I-ої роти скінчать школи, то з того часу буде вона цілком українська. Викладання науки буде по українські.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r018" type="chronicle" custom="readingOrder {index:17;} structure {type:chronicle;} item_id {value:kyiv1917-N04-19170927-i119-p03-a009;} part_index {value:3;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="824,936 1184,936 1184,1037 824,1037"/>
+      <TextEquiv>
+        <Unicode>Загальні Збори Київської Групи Української Партії Соціялістів - Революціонерів відбудуться 27 вересня (сентября) о 7-й годині вечора в Педагогічному Музею (кімната Військового Комітету).</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r019" type="chronicle" custom="readingOrder {index:18;} structure {type:chronicle;} item_id {value:kyiv1917-N04-19170927-i119-p03-a009;} part_index {value:4;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="824,1039 1182,1039 1182,1231 824,1231"/>
+      <TextEquiv>
+        <Unicode>Збори Київської Губерніяльної Української Ради одбудуться сьогодня 27 вересня о 11 год. в Клюбі Соц.-Фед. (В.-Володимирська 42). Порядок денний: 1) Доклад секретаріяту Ради. 2) Вибори президіума. 3) Важніщі події в українському житті за час від послідніх Зборів. 4) Доклади з місць. 5) Установчі Збори, доклад М. Морозова. 6) Український освітній фонд Київщини, доклад Ө. Питля. 7) Біжучі справи.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r020" type="chronicle" custom="readingOrder {index:19;} structure {type:chronicle;} item_id {value:kyiv1917-N04-19170927-i119-p03-a009;} part_index {value:5;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="822,1231 1181,1231 1181,1294 822,1294"/>
+      <TextEquiv>
+        <Unicode>В Університеті. В четвер 28 вересня відбудуться в Університеті св. Володимира о 11 год. ранку збори студентів-філологів.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r021" type="chronicle" custom="readingOrder {index:20;} structure {type:chronicle;} item_id {value:kyiv1917-N04-19170927-i119-p03-a009;} part_index {value:6;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="822,1291 1179,1291 1179,1632 822,1632"/>
+      <TextEquiv>
+        <Unicode>Українська Драматична Школа для робітників у Киіві. _Театральний Відділ при Генеральному Секретареві Народньої Освіти_ закладає драматичну школу для робітників. На курсах мають викладатись: початкова деклямація, художня деклямація, грім та мімодрама, ансамблі, сценічна практіка, граматіка української мови, історія літератури, історія театру, теорія дікції та деклямації. Лекції мають провадитись від 7 до 9 год. вечора, курси починаються з початку жовтня. Записуватись і довідуватись про умови вступу можна що-дня крім свят в Канцелярії Театрального Відділу (Велика-Володимирська, Педагогічний Музей) від 11—3 г. Записуватись можна й листовно. Про склад лекторів і термін початку лекцій буде оголошено.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r022" type="advertisement" custom="readingOrder {index:21;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="819,1654 1176,1654 1176,1990 819,1990"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r023" type="telegram" custom="readingOrder {index:22;} structure {type:telegram;} item_id {value:kyiv1917-N04-19170927-i119-p03-a010;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="842,2028 1168,2028 1168,2311 842,2311"/>
+      <TextEquiv>
+        <Unicode>Телеграми.
+
+Повідомлення Ставки.
+
+26 вересня.
+Північний фронт.
+Перестрілка жвава на рижському [нрзб]прямі в районі Буртнек, Мизихін-уси-[нрзб]г, Спіталі і на двинському напрямі, на [нрзб]ніч від озера Дрисвяти.
+[нрзб]хідний, Південно-Західний, Румунський,
+фронти.
+Перестрілка.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r024" type="telegram" custom="readingOrder {index:23;} structure {type:telegram;} item_id {value:kyiv1917-N04-19170927-i119-p03-a010;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1208,122 1574,122 1574,713 1208,713"/>
+      <TextEquiv>
+        <Unicode>Кавказський фронт.
+Нічого незвичайного.
+
+Балтійське море.
+Сім неприятельських апаратів скинуло на Гайнен 15 бомб. Убиті дві жінки, а одна ранена.
+
+Чорне море.
+Наші міноносці знищили в районі Босфора 7 шкун з вуглем причім злапали 20 полонених. Наша підводна лодка привела в Севастополь турецький пароход „Султан“, нагружений пшеницею, який вона злапала в районі Босфора.
+
+Становище на фронтах.
+ДІЄВА АРМІЯ, 24 сентября. На північному фронті опівдні німецька артілерія обстрілювала наші окопи в районі Цауске, на північ од псковського шосе. Після обстрілу німецьке військо зробило напад на позіції. Ми прогнали німців артілерійським вогнем. В той же час німці обстрілювали участок позіцій в районі Єнгельгардтсгоф. Наші розвідчики в районі Ілукста захопили в полон де-кілька німців. На инших фронтах перестрілка.
+
+Ворожий підводний човен.
+ЯЛТА, 24 сентября. Коло берегів Криму помічено ворожого підводного човна.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r025" type="article" custom="readingOrder {index:24;} structure {type:article;} item_id {value:kyiv1917-N04-19170927-i119-p03-a011;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1194,730 1558,730 1558,1502 1194,1502"/>
+      <TextEquiv>
+        <Unicode>Нове Времене Правительство.
+Укази Тимчасового Правительства.
+(Офіціяльно).
+ПЕТРОГРАД, 25 сентября.
+
+1. Член четвертої Державної Думи Олександр Коновалов призначається міністром торгу, промисловости і заступником міністра предсідателя.
+2. Товариш міністра праці Кузьма Гвоздев призначається міністром праці.
+3. Писяжний повірений округи московської судової палати Павло Малянтович призначається міністром суду.
+4. Заступник міністра-предсідателя, міністр закордонних справ Михайло Терещенко увільняється згідно заяві од першої з зазначених посад.
+5. Управляющій міністерством доріг Олександр Ліверовський призначається міністром доріг.
+6. Предсідатель московського областного воєнного-промислового комітету Сергій Смирнов призначається державним контрольором.
+7. Управляющій міністерством фінансів професор петроградського політехничного інстітуту Михайло Бернацький призначається міністром фінансів і залишається професором зазначенного політехнікуму.
+8. Комісар города Москви Микола Кишкин призначається міністром державного догляду.
+Указом тимчасового правительства,</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r026" type="chronicle" custom="readingOrder {index:25;} structure {type:chronicle;} item_id {value:kyiv1917-N04-19170927-i119-p03-a012;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1187,1510 1549,1510 1549,1870 1187,1870"/>
+      <TextEquiv>
+        <Unicode>Відбудовання і оздоровлення городів.
+
+МОСКВА, 26 вересня. 24 вересня розпочала свої роботи конференція (парада) по питанням відбудовання та оздоровлення городів. Скликав нараду союз городів. В роботах конференції беруть участь також і представники національних біженських організацій, урядових інстітуцій, врачебно санітарних, економічних, науково техничних та инших товариств. Але, дякуючи залізнодорожній забастовці, багато делегатів не прибуло. Открилась робота конференції промовою голови комісії главного комітету союзу городів Іванова.
+
+Далі виступали з промовами-прівітаннями представники ріжних організацій.
+
+По скінченню привітань нарада перейшла до слухання докладів.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r027" type="chronicle" custom="readingOrder {index:26;} structure {type:chronicle;} item_id {value:kyiv1917-N04-19170927-i119-p03-a012;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1182,1872 1541,1872 1541,2014 1182,2014"/>
+      <TextEquiv>
+        <Unicode>Білоруський З'їзд.
+
+МОСКВА, 26 вересня. Учора розпочав працю білоруський з'їзд. Головою вибрано Цвіткевича. На з'їзд прибуло 14 делегатів з внутрішніх губерній, в яких живуть білоруси—біженці. Вислухано привітання української та білоруської партій.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19170927-i119-p03-r028" type="chronicle" custom="readingOrder {index:27;} structure {type:chronicle;} item_id {value:kyiv1917-N04-19170927-i119-p03-a013;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1178,2011 1539,2011 1539,2326 1178,2326"/>
+      <TextEquiv>
+        <Unicode>Страйк робітників на нефтяних промислах.
+
+ТІФЛІС, 25 сентября. Кавказському комісару Джафарову, в звязку з питанням про страйк на бакинських промислах, передали по телеграфу з Баку, що нафтопромисловці одмовилися задовольнити вимоги робітників. Раді робітничих і салдатських депутатів пощастило одстрочити страйк на де-кілько днів. Страйк почнеться в середу в ранці. Всі підприємства, які працюють на оборону, страйкувати не будуть. Охорону промислів і заводів беруть на себе робітничі комітети. Організована виконавча стачечна комісія в складі представників Ради робіт[нрзб]</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

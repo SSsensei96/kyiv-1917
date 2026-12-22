@@ -1,0 +1,55 @@
+page_id	region_id	title_id	cleaning_model	item_type	continuation_status	cause_category	gt_words	gt_chars	gt_preview
+kyiv1917-N01-19170418-i096-p02	kyiv1917-N01-19170418-i096-p02-r012	N01	gemini-3.7-flash	article	continues_from_prev	cross_page_continuation_tail	17	147	Послѣ ряда другихъ рѣчей и замѣчаній исполнительный комитетъ единогласно присоединился къ резолюціи 
+kyiv1917-N01-19170613-i141-p03	kyiv1917-N01-19170613-i141-p03-r020	N01	gemini-3.7-flash	telegram	standalone	body_editorial_omitted	37	320	Съѣздъ увѣчныхъ воиновъ. ПЕТРОГРАДЪ, 11 іюня. Петроградскій комитетъ союза увѣчныхъ воиновъ напомина
+kyiv1917-N01-19170613-i141-p03	kyiv1917-N01-19170613-i141-p03-r039	N01	gemini-3.7-flash	telegram	standalone	body_editorial_omitted	130	1112	Заявленіе делегатовъ голландско-скандинавскаго комитета. СТОКГОЛЬМЪ, 10 іюня. Голландско-скандинавск
+kyiv1917-N01-19171027-i251-p04	kyiv1917-N01-19171027-i251-p04-r001	N01	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	18	58	4 К І Е В Л Я Н И Н Ъ Пятница, 27-го октября 1917 г. № 251
+kyiv1917-N02-19170423-i103-p01	kyiv1917-N02-19170423-i103-p01-r001	N02	deepseek-chat (KM_clean.py)	service	standalone	front_matter_header_or_service	2	6	№ 105.
+kyiv1917-N02-19170423-i103-p01	kyiv1917-N02-19170423-i103-p01-r003	N02	deepseek-chat (KM_clean.py)	service	standalone	front_matter_header_or_service	2	6	№ 103.
+kyiv1917-N02-19170906-i089-p01	kyiv1917-N02-19170906-i089-p01-r017	N02	deepseek-chat (KM_clean.py)	article	standalone	body_editorial_omitted	1	11	Большевизмъ
+kyiv1917-N02-19170906-i089-p02	kyiv1917-N02-19170906-i089-p02-r001	N02	deepseek-chat (KM_clean.py)	masthead	standalone	front_matter_header_or_service	5	21	2 Кіевская Мысль № 89
+kyiv1917-N02-19170906-i089-p02	kyiv1917-N02-19170906-i089-p02-r003	N02	deepseek-chat (KM_clean.py)	article	standalone	body_editorial_omitted	1	14	Правительство.
+kyiv1917-N02-19170906-i217-p03	kyiv1917-N02-19170906-i217-p03-r002	N02	deepseek-chat (KM_clean.py)	article	continues_from_prev	cross_page_continuation_tail	149	1201	въ этой борьбѣ; но, какъ извѣстно, ни въ совѣтской фракціи соц.-рев., ни въ исполнительномъ комитетѣ
+kyiv1917-N02-19170906-i217-p03	kyiv1917-N02-19170906-i217-p03-r043	N02	deepseek-chat (KM_clean.py)	telegram	standalone	body_editorial_omitted	26	229	Петроградскій гарнизонъ. (Отъ наш. корреспонд.). ПЕТРОГРАДЪ 5 сентября. Въ Смольномъ институтѣ состо
+kyiv1917-N02-19170906-i217-p03	kyiv1917-N02-19170906-i217-p03-r005	N02	deepseek-chat (KM_clean.py)	telegram	standalone	body_editorial_omitted	41	341	стояніи петроградскихъ частей при мобилизаціи въ связи съ заговоромъ Корнилова. Выяснилось, что въ г
+kyiv1917-N02-19170906-i217-p03	kyiv1917-N02-19170906-i217-p03-r022	N02	deepseek-chat (KM_clean.py)	telegram	standalone	body_editorial_omitted	117	961	Протестъ житомирскаго комитета союза офицеровъ. (Отъ нашего корреспондента). ЖИТОМИРЪ, 2 сентября. 3
+kyiv1917-N02-19170906-i217-p03	kyiv1917-N02-19170906-i217-p03-r006	N02	deepseek-chat (KM_clean.py)	telegram	standalone	body_editorial_omitted	28	217	ХАРЬКОВЪ, 4 сентября. Объединенный революціонный комитетъ постановилъ, что власть въ южномъ районѣ д
+kyiv1917-N02-19170906-i217-p03	kyiv1917-N02-19170906-i217-p03-r024	N02	deepseek-chat (KM_clean.py)	telegram	standalone	body_editorial_omitted	114	1024	Внутреннія извѣстія Раіонные сов. раб. и солд. депутатовъ въ Петроградѣ. (Отъ наш. корреспонд.). ПЕТ
+kyiv1917-N02-19170906-i217-p03	kyiv1917-N02-19170906-i217-p03-r039	N02	deepseek-chat (KM_clean.py)	telegram	standalone	body_editorial_omitted	48	418	Празднованіе полугодовщины революціи. (Отъ наш. корреспонд.). КРЕМЕНЧУГЪ, 4 сентября. Вчера городъ п
+kyiv1917-N02-19170906-i217-p03	kyiv1917-N02-19170906-i217-p03-r042	N02	deepseek-chat (KM_clean.py)	telegram	standalone	body_editorial_omitted	41	326	Твердыя цѣны. (Отъ наш. корреспонд.). СМѢЛА, 4 сентября. Объединенное собраніе продовольственной упр
+kyiv1917-N03-19170712-i086-p02	kyiv1917-N03-19170712-i086-p02-r001	N03	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	11	22	2 Н О В А Р А Д А № 86
+kyiv1917-N03-19170713-i087-p02	kyiv1917-N03-19170713-i087-p02-r001	N03	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	5	16	2 НОВА РАДА N 87
+kyiv1917-N03-19170905-i130-p03	kyiv1917-N03-19170905-i130-p03-r001	N03	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	5	17	№ 130 3 НОВА РАДА
+kyiv1917-N03-19171029-i175-p08	kyiv1917-N03-19171029-i175-p08-r001	N03	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	4	16	4 НОВА РАДА N178
+kyiv1917-N04-19170819-i088-p01	kyiv1917-N04-19170819-i088-p01-r001	N04	gemini-2.5-flash	masthead	standalone	front_matter_header_or_service	2	12	НАРОДНЯ ВОЛЯ
+kyiv1917-N04-19170819-i088-p01	kyiv1917-N04-19170819-i088-p01-r003	N04	gemini-2.5-flash	service	standalone	front_matter_header_or_service	25	189	Американські Українці пожертву[нрзб] чи Ц. Раді 100,000 руб. Фінляндські с.-д. звернулися з листом д
+kyiv1917-N04-19170819-i088-p01	kyiv1917-N04-19170819-i088-p01-r004	N04	gemini-2.5-flash	masthead	standalone	front_matter_header_or_service	22	97	№ 88. - Рік вид. I. - Щоденна народня газета. Субота 1 вересня н. ст. / 19 серпня ст. ст. 1917 р.
+kyiv1917-N04-19170819-i088-p01	kyiv1917-N04-19170819-i088-p01-r005	N04	gemini-2.5-flash	article	standalone	body_editorial_omitted	8	67	Нехай живе федеративна демократична республіка і автономія України!
+kyiv1917-N04-19170913-i108-p02	kyiv1917-N04-19170913-i108-p02-r001	N04	gemini-2.5-flash	masthead	standalone	front_matter_header_or_service	5	20	2 НАРОДНЯ ВОЛЯ N 108
+kyiv1917-N04-19170927-i119-p03	kyiv1917-N04-19170927-i119-p03-r001	N04	gemini-2.5-flash	masthead	standalone	front_matter_header_or_service	4	18	№ 119 НАРОДНЯ ВОЛЯ
+kyiv1917-N04-19170927-i119-p03	kyiv1917-N04-19170927-i119-p03-r005	N04	gemini-2.5-flash	chronicle	standalone	body_editorial_omitted	97	758	Французська воєнно-санітарна місія у Київі. Вчора ми вже повідомляли, що до Київа прибув представник
+kyiv1917-N04-19170928-i120-p01	kyiv1917-N04-19170928-i120-p01-r009	N04	gemini-2.5-flash	service	standalone	front_matter_header_or_service	37	253	"Увага. Контора газети ""Народня Воля"" звертається до тих передплатників, які передплатили до 1 жовтня"
+kyiv1917-N04-19170928-i120-p02	kyiv1917-N04-19170928-i120-p02-r011	N04	gemini-2.5-flash	masthead	standalone	front_matter_header_or_service	5	21	2 НАРОДНЯ ВОЛЯ N 120.
+kyiv1917-N04-19171021-i140-p03	kyiv1917-N04-19171021-i140-p03-r001	N04	gemini-2.5-flash	masthead	standalone	front_matter_header_or_service	14	30	№ 140 3. Н А Р О Д Н Я В О Л Я
+kyiv1917-N04-19171027-i145-p04	kyiv1917-N04-19171027-i145-p04-r001	N04	gemini-2.5-flash	masthead	standalone	front_matter_header_or_service	13	28	4 145. Н А Р О Д Н Я В О Л Я
+kyiv1917-N05-19170525-i043-p02	kyiv1917-N05-19170525-i043-p02-r001	N05	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	5	23	2 Робітнича Газета № 48
+kyiv1917-N05-19170525-i043-p02	kyiv1917-N05-19170525-i043-p02-r002	N05	gemini-3.7-flash	article	continues_from_prev	cross_page_continuation_tail	8	72	"Соціал-патріоти (оборонці) перешкоджають рухові і скривають тут правду""."
+kyiv1917-N05-19170702-i075-p03	kyiv1917-N05-19170702-i075-p03-r001	N05	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	5	23	№ 75 3 Робітнича Газета
+kyiv1917-N05-19170709-i081-p02	kyiv1917-N05-19170709-i081-p02-r001	N05	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	5	23	2 Робітнича Газета № 81
+kyiv1917-N05-19170903-i126-p03	kyiv1917-N05-19170903-i126-p03-r001	N05	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	5	24	№ 126 3 Робітнича Газета
+kyiv1917-N05-19171022-i165-p04	kyiv1917-N05-19171022-i165-p04-r001	N05	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	5	24	4 № 165 Робітнича Газета
+kyiv1917-N05-19171022-i165-p04	kyiv1917-N05-19171022-i165-p04-r015	N05	gemini-3.7-flash	service	standalone	front_matter_header_or_service	2	16	РЕДАГУЄ КОМІТЕТ.
+kyiv1917-N05-19171022-i165-p04	kyiv1917-N05-19171022-i165-p04-r026	N05	gemini-3.7-flash	service	standalone	front_matter_header_or_service	8	57	"Друкарця ""С. В. КУЛЬЖЕНКО"", Київ, Пушкинська, 4. Друкарця"
+kyiv1917-N06-19170507-i038-p02	kyiv1917-N06-19170507-i038-p02-r001	N06	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	6	22	2 З НАМЯ ТРУДА. №. 38.
+kyiv1917-N06-19170511-i041-p02	kyiv1917-N06-19170511-i041-p02-r001	N06	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	13	29	2 З Н А М Я Т Р У Д А. №. 41.
+kyiv1917-N06-19170511-i041-p02	kyiv1917-N06-19170511-i041-p02-r002	N06	gemini-3.7-flash	article	continues_from_prev	cross_page_continuation_tail	280	2071	стовъ, и городская дума была безсильна въ борьбѣ съ трамвайными заправилами. Электрическая станція в
+kyiv1917-N06-19170521-i050-p03	kyiv1917-N06-19170521-i050-p03-r001	N06	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	4	19	№. 50. ЗНАМЯ ТРУДА.
+kyiv1917-N06-19170521-i050-p03	kyiv1917-N06-19170521-i050-p03-r020	N06	gemini-3.7-flash	chronicle	standalone	body_editorial_omitted	20	192	"Ликвидація забастовка. Забастовка служащихъ въ галантерейномъ магазинѣ ""Ліонъ"" закончилась. Всѣ треб"
+kyiv1917-N06-19170603-i060-p04	kyiv1917-N06-19170603-i060-p04-r001	N06	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	13	28	4 З Н А М Я Т Р У Д А. № 60.
+kyiv1917-N07-19170314-i001-p01	kyiv1917-N07-19170314-i001-p01-r001	N07	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	5	25	Вторникъ 14 Марта 1917 г.
+kyiv1917-N07-19170314-i001-p01	kyiv1917-N07-19170314-i001-p01-r002	N07	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	3	11	Цѣна 3 коп.
+kyiv1917-N07-19170314-i001-p01	kyiv1917-N07-19170314-i001-p01-r015	N07	gemini-3.7-flash	service	standalone	front_matter_header_or_service	114	379	Отчетъ о пожертвованіяхъ поступившихъ въ пользу нашей газеты: На партійномъ собр. . 111 р. 65 к. отъ
+kyiv1917-N07-19170511-i023-p02	kyiv1917-N07-19170511-i023-p02-r001	N07	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	5	31	2 Голосъ Соціалъ-Демократа № 23
+kyiv1917-N07-19170511-i023-p02	kyiv1917-N07-19170511-i023-p02-r002	N07	gemini-3.7-flash	article	continues_from_prev	cross_page_continuation_tail	352	2735	теля, поняли, что самые противо-анархическіе, самые организованные элементы, рабочіе, являются и сам
+kyiv1917-N07-19170613-i045-p04	kyiv1917-N07-19170613-i045-p04-r002	N07	gemini-3.7-flash	chronicle	continues_from_prev	cross_page_continuation_tail	36	277	Товарищей агитаторовъ просятъ согласно постановленію К-та, ежедневно заходить въ секретаріатъ партіи
+kyiv1917-N07-19170613-i045-p04	kyiv1917-N07-19170613-i045-p04-r003	N07	gemini-3.7-flash	chronicle	standalone	body_editorial_omitted	31	201	Дежурство чл. организаціонной и агитаціонной комиссіи, отъ 7 до 9 ч. ежедневно, въ клубѣ. Туда-же об
+kyiv1917-N07-19170709-i067-p02	kyiv1917-N07-19170709-i067-p02-r001	N07	gemini-3.7-flash	masthead	standalone	front_matter_header_or_service	5	30	2 Голосъ С[...]-Демократа № 67

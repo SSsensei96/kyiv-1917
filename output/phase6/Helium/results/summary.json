@@ -1,0 +1,24 @@
+{
+  "completed": 57573,
+  "remaining": 0,
+  "genres": {
+    "service": 2682,
+    "advertisement": 9391,
+    "article": 13205,
+    "masthead": 2733,
+    "telegram": 18455,
+    "chronicle": 10590,
+    "obituary": 517
+  },
+  "mixed": 899,
+  "boundary": 6413,
+  "uncertain": 397,
+  "linked_regions": 708,
+  "regex_matches": 446,
+  "helium_matches": 553,
+  "reported_input_output_tokens": [
+    25394889,
+    333738
+  ],
+  "warning": "First linked ID per region. Repeated items and selection bias. Not corpus accuracy."
+}

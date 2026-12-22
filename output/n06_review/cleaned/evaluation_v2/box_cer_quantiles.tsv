@@ -1,0 +1,7 @@
+system	description	boxes	p25	median	p75	p90	pct_le_5pct_cer	pct_le_10pct_cer
+tess_box	Tesseract 5, oracle boxes (orus/ukr+orus, 2x, --psm 6)	763	0.0497	0.1026	0.1648	0.3384	0.2556	0.4928
+tess_page	Tesseract 5, full page (orus/ukr+orus, ad-masked, --psm 1)	763	0.0708	0.3007	0.6784	0.9105	0.1927	0.3080
+vlm_37	Whole-Page VLM — Uniform gemini-3.7-flash (49 pages)	763	0.0058	0.0302	0.1165	0.2086	0.5898	0.7064
+vlm_25	Whole-Page VLM — Uniform gemini-2.5-flash (49 pages)	763	0.0217	0.0781	0.1940	0.4083	0.4260	0.5596
+vlm_matched	Whole-Page VLM — Title-Matched (N01:3.8, N06:3.7, else 2.5)	763	0.0176	0.0564	0.1873	0.3779	0.4784	0.6042
+stage1	Pipeline Stage-1 Pre-Reform Slices (processed/prereform/)	763	0.0040	0.0156	0.0712	0.3528	0.6959	0.7903

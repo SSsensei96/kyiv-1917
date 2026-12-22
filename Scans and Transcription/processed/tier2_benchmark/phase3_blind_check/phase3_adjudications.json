@@ -1,0 +1,885 @@
+{
+ "kyiv1917-N06-19170507-i038-p03-r005": {
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:40:07Z"
+  },
+  "diff_1": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:40:09Z"
+  },
+  "diff_3": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:40:33Z"
+  },
+  "diff_4": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:40:26Z"
+  }
+ },
+ "kyiv1917-N02-19170423-i103-p01-r013": {
+  "diff_1": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:40:47Z"
+  },
+  "diff_2": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:15:24Z"
+  },
+  "diff_3": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:15:31Z"
+  },
+  "diff_4": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:16:20Z"
+  },
+  "diff_5": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:41:13Z"
+  }
+ },
+ "kyiv1917-N01-19170613-i141-p03-r025": {
+  "diff_1": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:16:45Z"
+  },
+  "diff_2": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:41:42Z"
+  },
+  "diff_3": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:41:51Z"
+  },
+  "diff_4": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:41:54Z"
+  }
+ },
+ "kyiv1917-N06-19170507-i038-p03-r006": {
+  "diff_1": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:42:03Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:42:41Z"
+  },
+  "diff_3": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:42:48Z"
+  },
+  "diff_4": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:42:52Z"
+  }
+ },
+ "kyiv1917-N03-19170521-i044-p01-r018": {
+  "diff_1": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:43:00Z"
+  },
+  "diff_2": {
+   "verdict": "ambiguous_print",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:44:56Z"
+  },
+  "diff_3": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:45:22Z"
+  },
+  "diff_4": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:45:31Z"
+  },
+  "diff_5": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:20:23Z"
+  },
+  "diff_6": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:20:31Z"
+  },
+  "diff_7": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:20:42Z"
+  },
+  "diff_8": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:20:49Z"
+  },
+  "diff_9": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:21:04Z"
+  },
+  "diff_10": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:21:13Z"
+  },
+  "diff_11": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:21:29Z"
+  },
+  "diff_12": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:21:31Z"
+  },
+  "diff_13": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:21:35Z"
+  },
+  "diff_14": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:21:37Z"
+  },
+  "diff_15": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:21:48Z"
+  },
+  "diff_16": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:22:10Z"
+  },
+  "diff_17": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:22:22Z"
+  }
+ },
+ "kyiv1917-N07-19170709-i067-p01-r002": {
+  "diff_5": {
+   "verdict": "ambiguous_print",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:54:17Z"
+  },
+  "diff_6": {
+   "verdict": "ambiguous_print",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:54:21Z"
+  },
+  "diff_7": {
+   "verdict": "ambiguous_print",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:54:29Z"
+  },
+  "diff_8": {
+   "verdict": "ambiguous_print",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:54:37Z"
+  },
+  "diff_9": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:54:55Z"
+  },
+  "diff_1": {
+   "verdict": "ambiguous_print",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:53:26Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:53:44Z"
+  },
+  "diff_3": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:54:11Z"
+  },
+  "diff_4": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:54:12Z"
+  }
+ },
+ "kyiv1917-N05-19170709-i081-p01-r003": {
+  "diff_1": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:55:19Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:55:28Z"
+  },
+  "diff_3": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:55:41Z"
+  }
+ },
+ "kyiv1917-N05-19171022-i165-p04-r002": {
+  "diff_1": {
+   "verdict": "ambiguous_print",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:55:56Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:56:02Z"
+  },
+  "diff_3": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:56:09Z"
+  },
+  "diff_4": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:56:10Z"
+  }
+ },
+ "kyiv1917-N02-19171005-i240-p03-r017": {
+  "diff_1": {
+   "verdict": "ambiguous_print",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:56:34Z"
+  }
+ },
+ "kyiv1917-N06-19170603-i060-p04-r011": {
+  "diff_1": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:56:55Z"
+  },
+  "diff_2": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:57:04Z"
+  },
+  "diff_3": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:29:53Z"
+  },
+  "diff_4": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-08T17:29:55Z"
+  },
+  "diff_5": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:57:19Z"
+  },
+  "diff_6": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:57:26Z"
+  }
+ },
+ "kyiv1917-N06-19170521-i050-p03-r022": {
+  "diff_2": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:58:23Z"
+  },
+  "diff_3": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:58:30Z"
+  },
+  "diff_4": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:58:41Z"
+  },
+  "diff_5": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:58:43Z"
+  },
+  "diff_6": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:58:50Z"
+  },
+  "diff_7": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:58:51Z"
+  },
+  "diff_8": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:58:57Z"
+  },
+  "diff_9": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:58:58Z"
+  },
+  "diff_1": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:57:42Z"
+  }
+ },
+ "kyiv1917-N05-19170525-i043-p02-r004": {
+  "diff_1": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:59:15Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:59:26Z"
+  }
+ },
+ "kyiv1917-N04-19170927-i119-p03-r011": {
+  "diff_1": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:59:39Z"
+  },
+  "diff_2": {
+   "verdict": "ambiguous_print",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T11:59:59Z"
+  },
+  "diff_3": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:00:12Z"
+  },
+  "diff_4": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:00:20Z"
+  },
+  "diff_5": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:00:24Z"
+  },
+  "diff_6": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:00:40Z"
+  },
+  "diff_7": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:00:50Z"
+  }
+ },
+ "kyiv1917-N04-19170927-i119-p03-r008": {
+  "diff_1": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:01:13Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:01:23Z"
+  },
+  "diff_3": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:01:29Z"
+  }
+ },
+ "kyiv1917-N07-19170314-i001-p01-r007": {
+  "diff_1": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:01:42Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:02:03Z"
+  }
+ },
+ "kyiv1917-N07-19170610-i043-p03-r007": {
+  "diff_1": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:02:13Z"
+  }
+ },
+ "kyiv1917-N02-19171005-i240-p03-r026": {
+  "diff_1": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:02:28Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:02:51Z"
+  }
+ },
+ "kyiv1917-N01-19170613-i141-p03-r026": {
+  "diff_1": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:03:01Z"
+  },
+  "diff_2": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:03:12Z"
+  },
+  "diff_3": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:03:31Z"
+  },
+  "diff_4": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:03:38Z"
+  },
+  "diff_5": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:03:42Z"
+  },
+  "diff_6": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:03:46Z"
+  }
+ },
+ "kyiv1917-N07-19170709-i067-p01-r011": {
+  "diff_1": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:03:57Z"
+  },
+  "diff_2": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:04:10Z"
+  },
+  "diff_3": {
+   "verdict": "ambiguous_print",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:04:17Z"
+  },
+  "diff_4": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:04:24Z"
+  },
+  "diff_5": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:04:27Z"
+  }
+ },
+ "kyiv1917-N01-19170617-i145-p01-r007": {
+  "diff_1": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:04:38Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:04:44Z"
+  }
+ },
+ "kyiv1917-N04-19170928-i120-p02-r009": {
+  "diff_1": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:04:52Z"
+  }
+ },
+ "kyiv1917-N02-19171028-i260-p04-r030": {
+  "diff_1": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:05:07Z"
+  }
+ },
+ "kyiv1917-N02-19170906-i217-p03-r011": {
+  "diff_1": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:05:40Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:05:45Z"
+  },
+  "diff_3": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:06:06Z"
+  }
+ },
+ "kyiv1917-N05-19170525-i043-p02-r009": {
+  "diff_1": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:06:15Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:06:26Z"
+  },
+  "diff_3": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:06:44Z"
+  }
+ },
+ "kyiv1917-N04-19170819-i088-p01-r003": {
+  "diff_1": {
+   "verdict": "ambiguous_print",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:07:14Z"
+  },
+  "diff_2": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:07:18Z"
+  },
+  "diff_3": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:07:26Z"
+  },
+  "diff_4": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:07:32Z"
+  }
+ },
+ "kyiv1917-N03-19170521-i044-p01-r001": {
+  "diff_1": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:07:44Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:08:34Z"
+  },
+  "diff_3": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:08:34Z"
+  },
+  "diff_4": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:08:33Z"
+  },
+  "diff_5": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:08:33Z"
+  },
+  "diff_6": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:08:33Z"
+  },
+  "diff_7": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:08:32Z"
+  },
+  "diff_8": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:08:31Z"
+  },
+  "diff_9": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:08:31Z"
+  },
+  "diff_14": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:08:28Z"
+  },
+  "diff_15": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:08:29Z"
+  },
+  "diff_13": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:08:28Z"
+  },
+  "diff_12": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:08:26Z"
+  },
+  "diff_10": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:08:30Z"
+  },
+  "diff_11": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:08:38Z"
+  }
+ },
+ "kyiv1917-N07-19170314-i001-p01-r006": {
+  "diff_1": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:09:27Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:09:37Z"
+  },
+  "diff_3": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:09:56Z"
+  },
+  "diff_4": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:10:02Z"
+  },
+  "diff_5": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:10:08Z"
+  },
+  "diff_6": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:10:22Z"
+  },
+  "diff_7": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:10:25Z"
+  }
+ },
+ "kyiv1917-N03-19170521-i044-p01-r017": {
+  "diff_1": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:10:32Z"
+  },
+  "diff_2": {
+   "verdict": "ambiguous_print",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:10:42Z"
+  }
+ },
+ "kyiv1917-N01-19170303-i062-p01-r006": {
+  "diff_1": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:10:47Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:10:53Z"
+  }
+ },
+ "kyiv1917-N04-19171027-i145-p04-r007": {
+  "diff_1": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:10:59Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:11:06Z"
+  }
+ },
+ "kyiv1917-N03-19171029-i175-p08-r004": {
+  "diff_1": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:11:52Z"
+  },
+  "diff_2": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:12:02Z"
+  },
+  "diff_3": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:12:06Z"
+  },
+  "diff_4": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:12:16Z"
+  },
+  "diff_5": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:12:22Z"
+  },
+  "diff_6": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:12:36Z"
+  },
+  "diff_7": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:12:38Z"
+  },
+  "diff_8": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:12:43Z"
+  }
+ },
+ "kyiv1917-N06-19170428-i030-p01-r003": {
+  "diff_1": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:13:00Z"
+  },
+  "diff_2": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:13:09Z"
+  },
+  "diff_3": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:13:18Z"
+  },
+  "diff_4": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:13:27Z"
+  },
+  "diff_5": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:13:34Z"
+  },
+  "diff_6": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:13:52Z"
+  },
+  "diff_7": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:14:00Z"
+  },
+  "diff_8": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:14:06Z"
+  },
+  "diff_9": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:14:10Z"
+  },
+  "diff_10": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:14:13Z"
+  }
+ },
+ "kyiv1917-N03-19170521-i044-p01-r022": {
+  "diff_1": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:14:24Z"
+  },
+  "diff_2": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:14:30Z"
+  },
+  "diff_3": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:14:39Z"
+  },
+  "diff_4": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:15:01Z"
+  },
+  "diff_5": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:15:06Z"
+  },
+  "diff_6": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:15:10Z"
+  }
+ },
+ "kyiv1917-N01-19170613-i141-p03-r023": {
+  "diff_1": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:15:19Z"
+  },
+  "diff_2": {
+   "verdict": "prefill_error",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:15:26Z"
+  },
+  "diff_3": {
+   "verdict": "blind_typo",
+   "custom_text": "",
+   "timestamp_utc": "2026-12-21T12:15:29Z"
+  }
+ }
+}

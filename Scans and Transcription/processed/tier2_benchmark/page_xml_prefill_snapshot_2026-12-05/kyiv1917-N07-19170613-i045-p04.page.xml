@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>KyivPress1917-Tier2-Pipeline</Creator>
+    <Created>2026-12-03T18:40:20Z</Created>
+    <LastChange>2026-12-04T15:02:59Z</LastChange>
+    <Comments>page_id=kyiv1917-N07-19170613-i045-p04; verified=false</Comments>
+  </Metadata>
+  <Page imageFilename="kyiv1917-N07-19170613-i045-p04.jpg" imageWidth="1966" imageHeight="3206">
+    <ReadingOrder>
+      <OrderedGroup id="ro_main" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="kyiv1917-N07-19170613-i045-p04-r001"/>
+        <RegionRefIndexed index="1" regionRef="kyiv1917-N07-19170613-i045-p04-r002"/>
+        <RegionRefIndexed index="2" regionRef="kyiv1917-N07-19170613-i045-p04-r003"/>
+        <RegionRefIndexed index="3" regionRef="kyiv1917-N07-19170613-i045-p04-r004"/>
+        <RegionRefIndexed index="4" regionRef="kyiv1917-N07-19170613-i045-p04-r005"/>
+        <RegionRefIndexed index="5" regionRef="kyiv1917-N07-19170613-i045-p04-r006"/>
+        <RegionRefIndexed index="6" regionRef="kyiv1917-N07-19170613-i045-p04-r007"/>
+        <RegionRefIndexed index="7" regionRef="kyiv1917-N07-19170613-i045-p04-r008"/>
+        <RegionRefIndexed index="8" regionRef="kyiv1917-N07-19170613-i045-p04-r009"/>
+        <RegionRefIndexed index="9" regionRef="kyiv1917-N07-19170613-i045-p04-r010"/>
+        <RegionRefIndexed index="10" regionRef="kyiv1917-N07-19170613-i045-p04-r011"/>
+        <RegionRefIndexed index="11" regionRef="kyiv1917-N07-19170613-i045-p04-r012"/>
+        <RegionRefIndexed index="12" regionRef="kyiv1917-N07-19170613-i045-p04-r013"/>
+        <RegionRefIndexed index="13" regionRef="kyiv1917-N07-19170613-i045-p04-r014"/>
+        <RegionRefIndexed index="14" regionRef="kyiv1917-N07-19170613-i045-p04-r015"/>
+        <RegionRefIndexed index="15" regionRef="kyiv1917-N07-19170613-i045-p04-r016"/>
+        <RegionRefIndexed index="16" regionRef="kyiv1917-N07-19170613-i045-p04-r017"/>
+        <RegionRefIndexed index="17" regionRef="kyiv1917-N07-19170613-i045-p04-r018"/>
+        <RegionRefIndexed index="18" regionRef="kyiv1917-N07-19170613-i045-p04-r019"/>
+        <RegionRefIndexed index="19" regionRef="kyiv1917-N07-19170613-i045-p04-r020"/>
+        <RegionRefIndexed index="20" regionRef="kyiv1917-N07-19170613-i045-p04-r021"/>
+        <RegionRefIndexed index="21" regionRef="kyiv1917-N07-19170613-i045-p04-r022"/>
+        <RegionRefIndexed index="22" regionRef="kyiv1917-N07-19170613-i045-p04-r023"/>
+        <RegionRefIndexed index="23" regionRef="kyiv1917-N07-19170613-i045-p04-r024"/>
+        <RegionRefIndexed index="24" regionRef="kyiv1917-N07-19170613-i045-p04-r025"/>
+        <RegionRefIndexed index="25" regionRef="kyiv1917-N07-19170613-i045-p04-r026"/>
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r001" type="masthead" custom="readingOrder {index:0;} structure {type:masthead;} item_id {value:kyiv1917-N07-19170613-i045-p04-a001;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="189,176 1840,176 1840,244 189,244"/>
+      <TextEquiv>
+        <Unicode>4 Голосъ Соціалъ-Демократа № 45</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r002" type="service" custom="readingOrder {index:1;} structure {type:service;} item_id {value:kyiv1917-N07-19170613-i045-p04-a001;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="120,276 716,276 716,471 120,471"/>
+      <TextEquiv>
+        <Unicode>Товарищей агитаторовъ просятъ согласно постановленію К-та, ежедневно заходить въ секретаріатъ партіи для полученія ордеровъ на право выступленія на митингѣ отъ имени партіи.
+
+◆ Просятъ товарищей, работающихъ въ Городскомъ Районѣ, доставлять свѣдѣнія о положеніи дѣлъ на мѣстахъ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r003" type="service" custom="readingOrder {index:2;} structure {type:service;} item_id {value:kyiv1917-N07-19170613-i045-p04-a001;} part_index {value:3;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="122,468 714,468 714,635 122,635"/>
+      <TextEquiv>
+        <Unicode>Дежурство чл. организаціонной и агитаціонной комиссіи, отъ 7 до 9 ч. ежедневно, въ клубѣ. Туда-же обращаться за агитаторами.
+Организаціонная и агитаціонная
+комиссія при Гор. Районѣ К. К.
+Р. С.-Д. Р. П.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r004" type="article" custom="readingOrder {index:3;} structure {type:article;} item_id {value:kyiv1917-N07-19170613-i045-p04-a002;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="118,664 714,664 714,1658 118,1658"/>
+      <TextEquiv>
+        <Unicode>Митингъ въ дѣтскомъ саду
+
+7 іюня на митингѣ, устроенномъ Военной организаціей при Кіевскомъ комитетѣ Р. С. Д. Р. П.
+
+Послѣ доклада Давнаръ-Запольскаго о выборахъ въ городское самоуправленіе и тов. В. Примакова — о текущемъ моментѣ собраніе свыше 1000 человѣкъ солдатъ и рабочихъ большинствомъ всѣхъ противъ одного приняло слѣдующую резолюцію:
+
+1) Видя единственный выходъ изъ царящей въ странѣ разрухи въ созданіи сильной власти собраніе предлагаетъ всему рабочему люду организоваться подъ краснымъ знаменемъ революціоннаго крыла соціаль-демократіи и передать власть въ руки Совѣтовъ Раб., Солдат., Крест. и Батрацкихъ Деп.
+
+2) Въ цѣляхъ достиженія скорѣйшаго мира безъ аннексій и контрибуцій на основѣ права націй на самоопредѣленіе, мира, исключающаго въ будущемъ возможность возникновенія такихъ же кровавыхъ войнъ, собраніе требуетъ немедленнаго заключенія перемирія на всѣхъ фронтахъ всѣхъ воюющихъ странъ.
+
+Во время перемирія должны быть разсмотрѣны и опубликованы тайные договоры имперіалистическихъ правительствъ воюющихъ странъ и само перемиріе д. б. использовано для пропаганды идеи мира всего міра и революціи противъ буржуазіи всѣхъ странъ.
+
+3) Для избѣжанія голода въ странѣ для уничтоженія разрухи въ производствѣ собраніе предлагаетъ немедленно передать фабрики и заводы подъ контроль рабочихъ а помѣщичью землею — подъ контроль крестьянскихъ организацій.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r005" type="article" custom="readingOrder {index:4;} structure {type:article;} item_id {value:kyiv1917-N07-19170613-i045-p04-a002;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="722,279 1313,279 1313,442 722,442"/>
+      <TextEquiv>
+        <Unicode>ихъ Совѣтовъ Солдатскихъ Депутатовъ, какъ солдаты царицына и матросы Кронштадта Предсѣдатель собранія Солдатъ 3 го авіаціоннаго парка Новиковъ.
+Секретарь Гринштейнъ. Слѣдуетъ подписи 32 участниковъ митинга.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r006" type="article" custom="readingOrder {index:5;} structure {type:article;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="828,474 1201,474 1201,526 828,526"/>
+      <TextEquiv>
+        <Unicode>Професс. союзы.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r007" type="article" custom="readingOrder {index:6;} structure {type:article;} item_id {value:kyiv1917-N07-19170613-i045-p04-a003;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="722,545 1311,545 1311,769 722,769"/>
+      <TextEquiv>
+        <Unicode>Засѣданіе секретаріата Ц. Б.
+
+9 іюня сост. засѣданіе Ц. Б. проф. союзовъ. Было доложено о выдачѣ И. К. С. Р. Д. 3 тыс. руб. на содержаніе Ц. Б.
+
+По вопросу о средствахъ для Центр. Примирительн. Камеры рѣшено просить объ отпускѣ 15 тыс. руб. изъ средствъ министерства труда.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r008" type="article" custom="readingOrder {index:7;} structure {type:article;} item_id {value:kyiv1917-N07-19170613-i045-p04-a002;} part_index {value:3;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="118,2385 710,2385 710,2626 118,2626"/>
+      <TextEquiv>
+        <Unicode>9) Протестуетъ противъ открытія скачекъ въ Кіевѣ, находя позорнымъ этотъ разг. страстей во время войны, когда на фронтѣ льется кровь, требуетъ реквизировать лошадей, скачущихъ на дипподромѣ, и послать ихъ на войну, на смѣну павшимъ лошадямъ, а буржуа, играющихъ на тотализаторѣ и кричащихъ о войнѣ до побѣды—немедленно послать въ окопы на смѣну павшимъ тов. солдатамъ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r009" type="article" custom="readingOrder {index:8;} structure {type:article;} item_id {value:kyiv1917-N07-19170613-i045-p04-a003;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="722,769 1311,769 1311,1529 722,1529"/>
+      <TextEquiv>
+        <Unicode>Цѣховая комиссія шорниковъ.
+
+3 іюня состоялось засѣданіе цеховой комиссіи шорниковъ союза рабочихъ по обработкѣ кожи.
+
+Одинъ изъ членовъ, ярко обрисовавъ экономическое положеніе рабочаго класса и выяснивъ всю необходимость для него классовой борьбы, горячо призываетъ товарищей вступить на этотъ единственно правильный путь, и смѣло итти впередъ.
+
+— „Довольно мы съ истинно-ослиной добродѣтелью тащили ярмо рабства и медленно вымирали голодной смертью отъ непосильнаго труда и дурной пищи и за все это воспѣвали еще благодарственные гимны своимъ земнымъ и небеснымъ кумирамъ.
+
+Довольно... Впередъ со всѣми неимущими къ неотъемленному праву каждаго человѣка жить по человѣчески!“ такъ заканчиваетъ ораторъ свою рѣчь.
+
+Въ заключеніе, заслушавъ докладъ представителей мастерскихъ, вскрывшихъ цѣлый рядъ несправедливыхъ и даже преступныхъ дѣйствій со стороны предпринимателей, собраніе постановило: делегировать чл. цеховой комиссіи для выясненія вопросовъ на мѣстахъ, а въ случаяхъ поручить заводскимъ комитетамъ воздѣйствовать на своихъ упрямыхъ управляющихъ, хозяевъ и т. п.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r010" type="article" custom="readingOrder {index:9;} structure {type:article;} item_id {value:kyiv1917-N07-19170613-i045-p04-a002;} part_index {value:4;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="118,1654 708,1654 708,1818 118,1818"/>
+      <TextEquiv>
+        <Unicode>4) Рѣшительно осуждаетъ политику коалиціоннаго министерства, шедшую до сих поръ подъ вліяніемъ буржуазіи въ разрѣзъ съ интересами рабочихъ и крестьянскихъ и давшую намъ лишь расформированіе полковъ, угрозу ссылкой въ каторжныя работы и т. д.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r011" type="article" custom="readingOrder {index:10;} structure {type:article;} item_id {value:kyiv1917-N07-19170613-i045-p04-a002;} part_index {value:5;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="118,1818 710,1818 710,1981 118,1981"/>
+      <TextEquiv>
+        <Unicode>5) Предлагаетъ товарищамъ—солдатамъ повсемѣстно переизбирать Совѣты Солдатскихъ депутатовъ и посылать туда товарищей, стоящихъ за неурѣзанные лозунги революціоннаго крыла соціаль-демократической рабочей партіи (большевиковъ).</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r012" type="article" custom="readingOrder {index:11;} structure {type:article;} item_id {value:kyiv1917-N07-19170613-i045-p04-a002;} part_index {value:6;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="118,1978 710,1978 710,2087 118,2087"/>
+      <TextEquiv>
+        <Unicode>На выборахъ въ городское самоуправленіе собраніе постановляетъ поддерживать большевиковъ съ ихъ неурѣзанными революціонными лозунгами.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r013" type="article" custom="readingOrder {index:12;} structure {type:article;} item_id {value:kyiv1917-N07-19170613-i045-p04-a002;} part_index {value:7;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="118,2084 710,2084 710,2247 118,2247"/>
+      <TextEquiv>
+        <Unicode>7) Требуетъ уравненія въ пособіи офицерскихъ семей съ солдатскими, требуетъ пособія для всѣхъ солдатскихъ семей безъ различія и дѣленія на семьи солдатъ запаса и дѣйствительной службы и требуетъ увеличенія общей суммы пособія.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r014" type="article" custom="readingOrder {index:13;} structure {type:article;} item_id {value:kyiv1917-N07-19170613-i045-p04-a002;} part_index {value:8;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="118,2247 710,2247 710,2385 118,2385"/>
+      <TextEquiv>
+        <Unicode>8) Для покрытія расходовъ на содержаніе арміи, на увеличеніе пайка солдатскимъ семьямъ на внутреннее устройство страны собраніе предлагаетъ конфисковать военныя прибыли капиталистовъ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r015" type="article" custom="readingOrder {index:14;} structure {type:article;} item_id {value:kyiv1917-N07-19170613-i045-p04-a002;} part_index {value:9;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="120,2626 710,2626 710,2760 120,2760"/>
+      <TextEquiv>
+        <Unicode>10) Требуетъ для солдатъ безплатнаго проѣзда по линіямъ всѣхъ дорогъ и трамваевъ, т. к. солдаты оторваны отъ работы. Жалованья получаютъ меньше рубля въ мѣсяцъ и заработать на проѣздъ не могутъ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r016" type="article" custom="readingOrder {index:15;} structure {type:article;} item_id {value:kyiv1917-N07-19170613-i045-p04-a002;} part_index {value:10;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="120,2760 710,2760 710,2927 120,2927"/>
+      <TextEquiv>
+        <Unicode>11) Шлетъ товарищескій привѣтъ товарищ. солдатамъ царицынскаго гарнизона, товарищ. матросамъ Балтійскаго флота и города Кронштадта за ихъ стойкость и преданность дѣлу революціи и выражаетъ пожеланіе чтобы вся армія и флотъ также сплотились вокругъ сво-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r017" type="article" custom="readingOrder {index:16;} structure {type:article;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="847,1565 1174,1565 1174,1622 847,1622"/>
+      <TextEquiv>
+        <Unicode>Среди солдатъ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r018" type="article" custom="readingOrder {index:17;} structure {type:article;} item_id {value:kyiv1917-N07-19170613-i045-p04-a004;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="722,1658 1311,1658 1311,2651 722,2651"/>
+      <TextEquiv>
+        <Unicode>Товарищи граждане!
+
+Революція Россійская, прокатившаяся волной по необъятной шири нашего государства. Съ первыхъ дней революціи каждый смертный Россіи чувствовалъ себя равноправнымъ гражданиномъ, всякъ кричалъ: мы всѣ равны, у насъ нѣтъ больше князей, царей, графовъ и т. п. и... только кричали. Эхо этихъ криковъ улетѣло въ небесную даль и унесло съ собой мысли, а князья, да графы и не помышляютъ о томъ, чтобы разстаться со своими титулами, со своимъ положеніемъ „лѣнтяевъ-дармоѣдовъ“. Слѣпому солдату-крестьянину говорятъ красивыя рѣчи эти вампиры, и онъ по своей слѣпотѣ вѣритъ этимъ хитро-сплетеніямъ, ему кричатъ эти убійцы „война до побѣдоноснаго конца“, мы должны побѣдить“. Товарищи солдаты, что значитъ побѣдить? Да, если воевать до побѣды надъ нашими угнетателями, надъ нашими насильниками, то мы всѣ готовы на это.
+
+Но въ томъ-то и дѣло, товарищи, что мы вмѣсто того, чтобъ бороться съ нашими врагами-капиталистами, боремся со своими братьями, рабочими другихъ странъ, отстаиваемъ своей грудью интересы ненавистной намъ буржуазіи. Пора, товарищи, открыть глаза на происходящее, посмотрѣть, кому нужна война, кому она что приноситъ. Кому приноситъ милліонные барыши и кому приноситъ смерть, раны и голодъ. И, посмотрѣвъ внимательно, мы всѣ въ одинъ голосъ скажемъ: „долой войну“, да здравствуетъ международное братство рабочихъ“.
+
+Солдатъ Малый.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r019" type="article" custom="readingOrder {index:18;} structure {type:article;} item_id {value:kyiv1917-N07-19170613-i045-p04-a005;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="722,2674 1311,2674 1311,2933 722,2933"/>
+      <TextEquiv>
+        <Unicode>Запрещеніе большевистскаго митинга.
+
+Въ м. Иванковъ, Кіев. губ., былъ посланъ агитаторъ отъ Кіев. Сов. Раб. Деп. т. Хабенскій (большевикъ). Но группа чиновниковъ, стоящихъ во главѣ мѣстнаго Исполнительнаго Комитета, потребовала указать, къ какой партіи принадлежитъ агитаторъ, заявивъ, что, если агитаторъ большевикъ, то митингъ они не разрѣшаютъ. Митингъ не состоялся.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r020" type="service" custom="readingOrder {index:19;} structure {type:service;} item_id {value:kyiv1917-N07-19170613-i045-p04-a006;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1313,289 1911,289 1911,1205 1313,1205"/>
+      <TextEquiv>
+        <Unicode>Собранія.
+Партійныя.
+
+Въ городскомъ клубѣ.
+(Универ. 11 ауд.), во вторникъ 13 іюня въ 7 ч. веч. состоится общее собраніе чл. городского районнаго клуба. Порядокъ дня: 1) докладъ правленія 2) довыборы чл. правленія.
+
+Въ Печерскомъ клубѣ.
+(Женск. Мед. Инст.) во вторникъ 13 іюня въ въ 7 ч. веч. т. Затонскій прочтетъ докладъ на тему: „Организація производства“.
+
+◆ Во вторникъ 13 іюня въ 6 ч. веч. во дворцѣ (ком. 9) состоится собраніе большевиковъ членовъ Исп. Ком. С. Р. Д. и представителей партіи въ Совѣтѣ.
+
+◆ Во вторникъ 13 іюня въ 7 час. веч. состоится засѣданіе Новостроенскаго районнаго комитета. Ввиду важности вопросовъ просятъ всѣхъ т. т. членовъ Комитета и кандидатовъ обязательно явиться.
+
+● Въ среду 14 іюня въ 8 ч. веч. въ Новостроенскомъ клубѣ состоится засѣданіе Организаціонной комиссіи при К. К. Р. С.-Д. Р. П. Просятъ районы прислать представителей.
+
+◆ Во вторникъ 13 іюня состоится собраніе Подольской Районной Технической комиссіи въ 6¹/₂ ч. веч. на Волошской ул. № 17.
+
+◆ Въ среду 14 іюня состоится открытіе Подольскаго Районнаго Клуба въ 7¹/₂ ч. веч. въ помѣщеніи клуба на Волошской ул. № 17. Будетъ прочитанъ докладъ о большевизмѣ и меньшевизмѣ въ революціи. Входъ свободный.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r021" type="service" custom="readingOrder {index:20;} structure {type:service;} item_id {value:kyiv1917-N07-19170613-i045-p04-a007;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1313,1205 1909,1205 1909,1529 1313,1529"/>
+      <TextEquiv>
+        <Unicode>Профессіональныя.
+
+◆ Въ среду 14 іюня въ 7 ч. веч. состоится делегатское собраніе при Союзѣ портныхъ. О помѣщеніи будетъ объявлено особо.
+
+Порядокъ дня: 1) принятіе устава, 2) текущія дѣла.
+
+Отъ 5 до 25 чел. посылаютъ 1 чел., отъ 25 до 50 — 2, отъ 50 до 100 — 3 и на каждые 100 слѣд. — еще одного. Просятъ товарищей, не избравшихъ делегатовъ, избрать и прислать съ письменными мандатами.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r022" type="service" custom="readingOrder {index:21;} structure {type:service;} item_id {value:kyiv1917-N07-19170613-i045-p04-a007;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1315,1529 1907,1529 1907,1738 1315,1738"/>
+      <TextEquiv>
+        <Unicode>✦ Въ Воскресенье 18 іюня въ университетѣ въ 14 аудит. въ 2 ч. дня будетъ общее собраніе членовъ союза рабочихъ по обракоткѣ дерева.
+ПРАВЛЕНІЕ.
+
+✦ Во вторникъ 13 іюня въ 7 ч. веч. во 2 аудит. Университета собраніе секціи арматурщиковъ при союзѣ металлистовъ. Просятъ обязательно явиться.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r023" type="service" custom="readingOrder {index:22;} structure {type:service;} item_id {value:kyiv1917-N07-19170613-i045-p04-a008;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1313,1738 1907,1738 1907,2007 1313,2007"/>
+      <TextEquiv>
+        <Unicode>Заводскіе комитеты.
+
+✦ Правленія профессіональнаго союза рабочихъ по обработкѣ дерева сообщаетъ, что 15 іюня въ четвергъ въ помѣщеніи союза Думская № 2 въ 7 ч. веч. будетъ собраніе представителей заводскихъ комитетовъ.
+
+Просимъ заводскіе комитеты древообдѣлывающей промышленности прислать своихъ представителей.
+ПРАВЛЕНІЕ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r024" type="service" custom="readingOrder {index:23;} structure {type:service;} item_id {value:kyiv1917-N07-19170613-i045-p04-a009;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1313,2023 1907,2023 1907,2635 1313,2635"/>
+      <TextEquiv>
+        <Unicode>Извѣщенія.
+
+Подольскій районный комитетъ.
+Секретаріатъ Подольскаго Районнаго комитета помѣщается на Волошской ул. № 17 (во дворѣ). Дежурства отъ 6—10 ч. веч.
+◆ Обще-городскимъ Комитетомъ Р. С.-Д. Р. П. открыта партійная библіотека. Книги выдаются ежедневно отъ 7—9 веч.
+Въ конторѣ „Голоса Соц.-Д.“
+◆ Делегатское собр. проф. союза металлистовъ, назначенное на воскресенье, откладывается на средину слѣдующей недѣли, о чемъ будетъ объявлено особо.
+◆ Правленіе Проф. Союза Служащихъ въ Торг., Пром., Кред., Страх. и Обществен. Учрежд. Ю.-З. Края убѣдительно проситъ всѣхъ товарищей, имѣющихъ на рукахъ квитанціонныя книжки или подписные листы немедленно доставить ихъ казначею Правленія. Казначей Правленія будетъ находиться въ помѣщеніи Правленія ежедневно отъ 7 до 9 ч. веч.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r025" type="service" custom="readingOrder {index:24;} structure {type:service;} item_id {value:kyiv1917-N07-19170613-i045-p04-a009;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1313,2642 1909,2642 1909,2901 1313,2901"/>
+      <TextEquiv>
+        <Unicode>Центральная муниципальная комиссія постановила:
+Районы обязаны къ субботѣ 17 іюня составить списки товарищей по 30 челов. въ каждомъ съ указаніемъ точн. адреса для участія въ работахъ по выборамъ при городской управѣ. Списки представить дежурному муницип. комиссіи: Дворецъ, комната 9 отъ 10 до 5 ч. веч.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170613-i045-p04-r026" type="masthead" custom="readingOrder {index:25;} structure {type:masthead;} item_id {value:kyiv1917-N07-19170613-i045-p04-a010;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1337,2921 1885,2921 1885,2950 1337,2950"/>
+      <TextEquiv>
+        <Unicode>Кіевъ, Тип, „РАБОТНИКЪ“, Крещатикъ 7.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

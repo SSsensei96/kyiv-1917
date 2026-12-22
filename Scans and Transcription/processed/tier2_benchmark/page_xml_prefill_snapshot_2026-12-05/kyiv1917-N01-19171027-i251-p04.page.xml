@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>KyivPress1917-Tier2-Pipeline</Creator>
+    <Created>2026-12-03T18:40:15Z</Created>
+    <LastChange>2026-12-04T15:02:49Z</LastChange>
+    <Comments>page_id=kyiv1917-N01-19171027-i251-p04; verified=false</Comments>
+  </Metadata>
+  <Page imageFilename="kyiv1917-N01-19171027-i251-p04.jpg" imageWidth="1600" imageHeight="2400">
+    <ReadingOrder>
+      <OrderedGroup id="ro_main" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="kyiv1917-N01-19171027-i251-p04-r001"/>
+        <RegionRefIndexed index="1" regionRef="kyiv1917-N01-19171027-i251-p04-r002"/>
+        <RegionRefIndexed index="2" regionRef="kyiv1917-N01-19171027-i251-p04-r003"/>
+        <RegionRefIndexed index="3" regionRef="kyiv1917-N01-19171027-i251-p04-r005"/>
+        <RegionRefIndexed index="4" regionRef="kyiv1917-N01-19171027-i251-p04-r006"/>
+        <RegionRefIndexed index="5" regionRef="kyiv1917-N01-19171027-i251-p04-r007"/>
+        <RegionRefIndexed index="6" regionRef="kyiv1917-N01-19171027-i251-p04-r011"/>
+        <RegionRefIndexed index="7" regionRef="kyiv1917-N01-19171027-i251-p04-r014"/>
+        <RegionRefIndexed index="8" regionRef="kyiv1917-N01-19171027-i251-p04-r018"/>
+        <RegionRefIndexed index="9" regionRef="kyiv1917-N01-19171027-i251-p04-r021"/>
+        <RegionRefIndexed index="10" regionRef="kyiv1917-N01-19171027-i251-p04-r022"/>
+        <RegionRefIndexed index="11" regionRef="kyiv1917-N01-19171027-i251-p04-r017"/>
+        <RegionRefIndexed index="12" regionRef="kyiv1917-N01-19171027-i251-p04-r023"/>
+        <RegionRefIndexed index="13" regionRef="kyiv1917-N01-19171027-i251-p04-r025"/>
+        <RegionRefIndexed index="14" regionRef="kyiv1917-N01-19171027-i251-p04-r026"/>
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="kyiv1917-N01-19171027-i251-p04-r001" type="masthead" custom="readingOrder {index:0;} structure {type:masthead;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="89,127 1504,127 1504,178 89,178"/>
+      <TextEquiv>
+        <Unicode>4  К І Е В Л Я Н И Н Ъ  Пятница, 27-го октября 1917 г. № 251</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N01-19171027-i251-p04-r002" type="telegram" custom="readingOrder {index:1;} structure {type:telegram;} item_id {value:kyiv1917-N01-19171027-i251-p04-a002;} part_index {value:1;} continuation {value:continues_from_prev;} article_group_id {value:;}">
+      <Coords points="46,187 294,187 294,905 46,905"/>
+      <TextEquiv>
+        <Unicode>эту минуту, когда оно напрягаетъ все для рѣшительной борьбы.
+
+Въ концѣ засѣданія принято предложеніе эсеровъ поручить управѣ принять всѣ мѣры для охраны населенія Москвы, создавъ при городскомъ управленіи «Комитетъ общественной безопасности» съ представительствомъ демократическихъ организацій.
+
+МОСКВА, 26 октября. Въ засѣданіи московскаго совѣта рабочихъ депутатовъ былъ предложенъ предсѣдательствовавшему Смидовичу рядъ вопросовъ по поводу дѣйствій большевиковъ въ Москвѣ: на какомъ основаніи и по чьему распоряженію занять большевиками почтамтъ, гдѣ большевики пытались ввести цензуру. Большевикъ Ведерниковъ, который осуществлялъ захватъ почтамта, сознается, что ни президіумъ, ни исполнительный комитетъ ему полномочій не давалъ, а онъ дѣйствовалъ, какъ членъ партіи большевиковъ, ибо большевистская фракція совѣта полагала, что въ этомъ дѣлѣ медлить невозможно.
+
+МОСКВА, 26 октября. Сегодня съ утра на улицахъ большое оживленіе. Вездѣ много вооруженныхъ солдатъ. Буржуазныя газеты «Рус. Слово», «Утро Россіи», «Моск. Вѣдомости», «Раннее Утро» и другія не вышли. Еще ночью въ типографіи этихъ газетъ явились большевики и запретили печатаніе газетъ. Редакціи и типографіи охраняются вооруженными солдатами. Вышли только соціалистическія газеты. Въ теченіе дня ожидаются важныя событія.
+
+МОСКВА, 26 октября. Рядъ фабрикъ подъ вліяніемъ большевистской агитаціи вынесъ резолюціи о необходимости немедленнаго захвата власти.
+
+Сегодня состоялся рядъ фракціонныхъ засѣданій, на которыхъ положеніе признается тяжелымъ. Меньшевики и эсеры, рѣзко осуждая шагъ большевиковъ, опредѣленно укажутъ свою линію поведенія. Аналогичное рѣшеніе приметъ дума въ экстренномъ засѣданіи.
+
+Въ Москвѣ въ связи съ тревожнымъ положеніемъ усилена охрана банковъ, почты, телеграфа и телефона, настроеніе высшихъ чиновъ штаба, а также команднаго состава сравнительно спокойное.
+
+Послѣ часа дня телефонное сообщеніе съ Петроградомъ оборвалось.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N01-19171027-i251-p04-r003" type="telegram" custom="readingOrder {index:2;} structure {type:telegram;} item_id {value:kyiv1917-N01-19171027-i251-p04-a003,kyiv1917-N01-19171027-i251-p04-a004;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="45,936 288,936 288,1352 45,1352"/>
+      <TextEquiv>
+        <Unicode>Итало-австрійскій фронтъ.
+
+МОСКВА, 26 октября. На итальянскомъ фронтѣ австро-германцы продолжаютъ развивать энергичное наступленіе. По сообщеніямъ германцевъ, ими форсирована рѣка Тальяменто. Итальянскія бригады, пытавшіяся сопротивляться въ верхнемъ теченіи этой рѣки, сбиты и отходятъ. Въ бояхъ за переправы на Тальяменто захвачено германцами 6 тысячъ плѣнныхъ. По послѣднимъ свѣдѣніямъ, также изъ германскихъ источниковъ, началось отступленіе итальянцевъ съ горъ на участкѣ между верховьями Тальяменто и Кольбриконъ, т. е. операціи охватили фронтъ протяженіемъ болѣе 200 верстъ. Австро-германцами за двѣ недѣли наступленія въ Италіи взято въ плѣнъ около 200 тысячъ, 1300 орудій, а также богатая военная добыча, которую невозможно было увезти.
+
+(Соб. кор.).
+Потопленіе девяти пароходовъ.
+
+КОПЕНГАГЕНЪ, 24 октября. Агентство Вольфа оффиціально сообщаетъ, что въ сѣверной части Сѣвернаго моря германская подводная лодка потопила пять пароходовъ и четыре парохода на пути между Норвегіей и Англіей. (П. А.).</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N01-19171027-i251-p04-r005" type="article" custom="readingOrder {index:3;} structure {type:article;} item_id {value:kyiv1917-N01-19171027-i251-p04-a005;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="40,1377 288,1377 288,1971 40,1971"/>
+      <TextEquiv>
+        <Unicode>Передъ выпускомъ номера.
+
+Отъ исполнит. комитета совѣта крестьянскихъ депутатовъ.
+
+Во всѣ губернскіе совѣты крестьянскихъ депутатовъ, губернскимъ городскимъ и земскимъ управамъ отъ исполнительнаго комитета всероссійскаго совѣта крестьянскихъ депутатовъ. Ко всѣмъ крестьянамъ, солдатамъ и рабочимъ. Вся власть Учредительному Собранію.
+
+Противъ воли представителей всероссійскаго крестьянства и представителей арміи власть захватывается Петроградскимъ совѣтомъ рабочихъ и солдатскихъ депутатовъ. Захватъ власти за три недѣли до Учредительнаго Собранія есть захватъ правъ всего народа. Петроградскій совѣтъ рабочихъ и солдатскихъ депутатовъ началъ братоубійственную войну, когда врагъ стоитъ у воротъ столицы. Арміи вновь нанесенъ ударъ въ спину. Сопротивляемость ея ослабляется. Петроградскій совѣтъ обѣщаетъ миръ, хлѣбъ, и землю — это ложь. Исполнительный комитетъ всероссійскаго совѣта крестьянскихъ депутатовъ, стоя на стражѣ интересовъ крестьянства, призываетъ не вѣрить петроградскому совѣту рабочихъ и солдатскихъ депутатовъ и органамъ, имъ поставленнымъ. Ни на минуту не останавливайте выборовъ въ Учредительное Собраніе. Тѣснѣе сплотитесь вокругъ своихъ крестьянскихъ организацій и рѣшительно подавляйте всякія попытки къ грабежамъ и разбоямъ. Вся власть Учредительному Собранію. Ни одного дня отсрочки.
+
+Исполнительный комитетъ всероссійскаго совѣта крестьянскихъ депутатовъ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N01-19171027-i251-p04-r006" type="chronicle" custom="readingOrder {index:4;} structure {type:chronicle;} item_id {value:kyiv1917-N01-19171027-i251-p04-a006;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="46,1978 288,1978 288,2200 46,2200"/>
+      <TextEquiv>
+        <Unicode>— На улицахъ Кіева. Въ концѣ ночи — между 1—4 часами улицы Кіева безлюдствовали. По темнымъ угламъ стояли караулы, причемъ часто въ одномъ мѣстѣ стояли караулы украинскихъ войскъ и войскъ правительственныхъ.
+
+Около 2-хъ час. ночи украинцы подходили къ «позиціи» правительственныхъ войскъ и пытались завести разговоръ, не приведшій ни къ какимъ результатамъ.
+
+Центральная Рада заявила командующему войсками, что она рѣшительно выступаетъ противъ бунта Ленина.
+
+—
+
+Изъ кіевскаго арсенала вчера украинцами и рабочими взято 3000 винтовокъ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N01-19171027-i251-p04-r007" type="advertisement" custom="readingOrder {index:5;} structure {type:advertisement;} item_id {value:kyiv1917-N01-19171027-i251-p04-a007,kyiv1917-N01-19171027-i251-p04-a008,kyiv1917-N01-19171027-i251-p04-a009;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="291,185 539,185 539,2256 291,2256"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N01-19171027-i251-p04-r011" type="advertisement" custom="readingOrder {index:6;} structure {type:advertisement;} item_id {value:kyiv1917-N01-19171027-i251-p04-a009,kyiv1917-N01-19171027-i251-p04-a010;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="538,190 787,190 787,2256 538,2256"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N01-19171027-i251-p04-r014" type="advertisement" custom="readingOrder {index:7;} structure {type:advertisement;} item_id {value:kyiv1917-N01-19171027-i251-p04-a010,kyiv1917-N01-19171027-i251-p04-a011;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="780,191 1032,191 1032,1991 780,1991"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N01-19171027-i251-p04-r018" type="advertisement" custom="readingOrder {index:8;} structure {type:advertisement;} item_id {value:kyiv1917-N01-19171027-i251-p04-a012;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1039,179 1284,179 1284,1516 1039,1516"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N01-19171027-i251-p04-r021" type="advertisement" custom="readingOrder {index:9;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1037,1577 1522,1577 1522,1668 1037,1668"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N01-19171027-i251-p04-r022" type="advertisement" custom="readingOrder {index:10;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1038,1670 1523,1670 1523,1987 1038,1987"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N01-19171027-i251-p04-r017" type="advertisement" custom="readingOrder {index:11;} structure {type:advertisement;} item_id {value:kyiv1917-N01-19171027-i251-p04-a014;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="781,1994 1517,1994 1517,2258 781,2258"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N01-19171027-i251-p04-r023" type="advertisement" custom="readingOrder {index:12;} structure {type:advertisement;} item_id {value:kyiv1917-N01-19171027-i251-p04-a012;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1286,194 1530,194 1530,1502 1286,1502"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N01-19171027-i251-p04-r025" type="advertisement" custom="readingOrder {index:13;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1038,1507 1522,1507 1522,1574 1038,1574"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N01-19171027-i251-p04-r026" type="service" custom="readingOrder {index:14;} structure {type:service;} item_id {value:kyiv1917-N01-19171027-i251-p04-a015;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="114,2268 795,2268 795,2290 114,2290"/>
+      <TextEquiv>
+        <Unicode>Типо-Литографія Товарищества И. Н. Кушнеревъ и К°, въ Кіевѣ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

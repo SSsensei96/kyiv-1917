@@ -1,0 +1,72 @@
+{
+  "version": 2,
+  "locked": true,
+  "sample_size": 35,
+  "adjudicated_boxes": 35,
+  "exact_match_boxes": 1,
+  "total_hunks": 163,
+  "remaining_hunks": 0,
+  "verdicts": {
+    "ambiguous_print": 12,
+    "blind_typo": 96,
+    "custom": 0,
+    "prefill_error": 55
+  },
+  "eligible_pool_boxes": 238,
+  "eligible_pool_chars": 95010,
+  "eligible_pool_words": 12387,
+  "decision_sha256": "35c0ebec426c13e2b36bd56b3eb179a324ec6d1410c28a04b2ba39a422b494c4",
+  "weighted_raw_blind_vs_gt_cer": [
+    0.02653182794861764,
+    0.011744560934162342,
+    0.045872134080931486
+  ],
+  "pooled_raw_blind_vs_gt_cer": 0.04561278863232682,
+  "weighted_strict_prefill_residual_cer": [
+    0.017424086289406653,
+    0.0033454869620277695,
+    0.03617592872704827
+  ],
+  "pooled_strict_prefill_residual_cer": 0.031047957371225576,
+  "weighted_box_strict_prefill_residual_cer": [
+    0.01778640820429419,
+    0.0033508275869614844,
+    0.037093112988550815
+  ],
+  "weighted_blind_scenario_prefill_residual_cer": [
+    0.017752626371555447,
+    0.004101710022439984,
+    0.03631223194253512
+  ],
+  "pooled_blind_scenario_prefill_residual_cer": 0.03147424511545293,
+  "weighted_blind_slip_cer": [
+    0.00877920157706219,
+    0.006112076241662224,
+    0.012360132791649223
+  ],
+  "pooled_blind_slip_cer": 0.014138543516873889,
+  "weighted_raw_blind_vs_gt_wer": [
+    0.0860743294627196,
+    0.0666576628997976,
+    0.10812851276915537
+  ],
+  "pooled_raw_blind_vs_gt_wer": 0.11813904861474124,
+  "weighted_strict_prefill_residual_wer": [
+    0.03654514247575647,
+    0.019634382975905123,
+    0.05679742620507273
+  ],
+  "pooled_strict_prefill_residual_wer": 0.04966021955044433,
+  "weighted_blind_scenario_prefill_residual_wer": [
+    0.04159808259822972,
+    0.025280717518324936,
+    0.061356628924286595
+  ],
+  "pooled_blind_scenario_prefill_residual_wer": 0.05593308938839519,
+  "weighted_blind_slip_wer": [
+    0.04447624686448989,
+    0.0338669506476275,
+    0.0557848245858933
+  ],
+  "pooled_blind_slip_wer": 0.06220595922634605
+}

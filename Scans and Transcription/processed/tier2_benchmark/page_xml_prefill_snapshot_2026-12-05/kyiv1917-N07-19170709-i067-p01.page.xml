@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>KyivPress1917-Tier2-Pipeline</Creator>
+    <Created>2026-12-03T18:40:21Z</Created>
+    <LastChange>2026-12-04T15:02:59Z</LastChange>
+    <Comments>page_id=kyiv1917-N07-19170709-i067-p01; verified=false</Comments>
+  </Metadata>
+  <Page imageFilename="kyiv1917-N07-19170709-i067-p01.jpg" imageWidth="1966" imageHeight="3141">
+    <ReadingOrder>
+      <OrderedGroup id="ro_main" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="kyiv1917-N07-19170709-i067-p01-r001"/>
+        <RegionRefIndexed index="1" regionRef="kyiv1917-N07-19170709-i067-p01-r002"/>
+        <RegionRefIndexed index="2" regionRef="kyiv1917-N07-19170709-i067-p01-r003"/>
+        <RegionRefIndexed index="3" regionRef="kyiv1917-N07-19170709-i067-p01-r004"/>
+        <RegionRefIndexed index="4" regionRef="kyiv1917-N07-19170709-i067-p01-r005"/>
+        <RegionRefIndexed index="5" regionRef="kyiv1917-N07-19170709-i067-p01-r006"/>
+        <RegionRefIndexed index="6" regionRef="kyiv1917-N07-19170709-i067-p01-r007"/>
+        <RegionRefIndexed index="7" regionRef="kyiv1917-N07-19170709-i067-p01-r008"/>
+        <RegionRefIndexed index="8" regionRef="kyiv1917-N07-19170709-i067-p01-r009"/>
+        <RegionRefIndexed index="9" regionRef="kyiv1917-N07-19170709-i067-p01-r010"/>
+        <RegionRefIndexed index="10" regionRef="kyiv1917-N07-19170709-i067-p01-r011"/>
+        <RegionRefIndexed index="11" regionRef="kyiv1917-N07-19170709-i067-p01-r012"/>
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="kyiv1917-N07-19170709-i067-p01-r001" type="masthead" custom="readingOrder {index:0;} structure {type:masthead;} item_id {value:kyiv1917-N07-19170709-i067-p01-a001;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="24,182 1734,182 1734,977 24,977"/>
+      <TextEquiv>
+        <Unicode>Россійская Соціалъ-Демократическая Рабочая Партія
+
+Пролетаріи всѣхъ странъ, соединяйтесь
+
+Цѣна 6 коп.
+ГОЛОСЪ СОЦІАЛЬ-ДЕМОКРАТА
+
+Орган Кіевскаго Комитета Россійск. Соц.-Дем. Р. Партіи.
+
+Адрес редакціи: Кіев, Александровская улица Дворец (При Совѣтѣ Рабочих Депутатов), телеф. 64-71.  
+„ конторы: Кіев, Думская пл. 2, дом быв. Дворянск. Собранія, телеф. 64-70.
+
+№ 67. Ежедневная рабочая газета. Воскресенье 9 Іюля 1917 г.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170709-i067-p01-r002" type="article" custom="readingOrder {index:1;} structure {type:article;} item_id {value:kyiv1917-N07-19170709-i067-p01-a004;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="24,983 1734,983 1734,1382 24,1382"/>
+      <TextEquiv>
+        <Unicode>Товарищи Рабочіе и Солдаты!
+„Голосу Соц. Дем.“ необходимо имѣть свою типографію. Чтобы купить типографію нужно 25000 рублей.
+Эти деньги мы можем получить лишь от вас, тов. рабочіе и солдаты.
+Вы не дадите замолкнуть Голосу революціонной соціаль-демократіи—вашему голосу.
+За недѣлю мы должны получить нужныя деньги. Дѣлайте взносы и отчисленія на типографію «Голоса Соц.-Дем.».
+Пріем пожертвованій в конторѣ газеты «Голос Соц.-Дем.» (Думская пл., 2) и во всѣх кіосках Кіевскаго Комитета Р. С.-Д. Р. П.
+Кіевскій Комитет Р. С.-Д. Р. П.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170709-i067-p01-r003" type="service" custom="readingOrder {index:2;} structure {type:service;} item_id {value:kyiv1917-N07-19170709-i067-p01-a003;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="24,1420 586,1420 586,1671 24,1671"/>
+      <TextEquiv>
+        <Unicode>С 1 іюня газета „Голос Соц.-Дем.“
+выходит ежедневно.
+Подписка принимается с 1 и 15 числа каждаго мѣсяца.
+Подписная плата (временно)
+1 мѣсяц 1 р. 50 к., 3 мѣс. 4 руб. 50 коп.,
+6 мѣс. 8 руб. 50 коп.
+Цѣна № въ рознич. продажѣ 6 коп.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170709-i067-p01-r004" type="advertisement" custom="readingOrder {index:3;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="607,1426 1726,1426 1726,1881 607,1881"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170709-i067-p01-r005" type="article" custom="readingOrder {index:4;} structure {type:article;} item_id {value:kyiv1917-N07-19170709-i067-p01-a006;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="12,1690 572,1690 572,2563 12,2563"/>
+      <TextEquiv>
+        <Unicode>Товарищи!
+
+Записывайтесь въ члены Кіевской Организаціи Россійской Соціал-Демократической рабочей партіи.
+
+Секретаріат партіи и контора газеты „Гол. Соц. Демок.“ находятся въ пом. быв. Дворянск. Собранія (Думская пл. 2). Дежурство ежедн. от 11—1 ч. дня и от 5—9 ч. веч.
+
+Бюро Кіевскаго К-та находится во Дворцѣ, Александровская ул. (при С. Р. Д.), тел. 64-71. Секретарь партіи принимает по дѣлам партіи ежедневно от 11 до 1 ч. дня и от 5 до 8 ч. в.
+
+Секретаріат Кіевскаго Окружного Комитета Р. С.-Д. Р. П. помѣщается во Дворцѣ, комната № 9.
+
+Секретарь Окружного комитета принимает по дѣлам партіи ежедневно от 11 до 1 ч. дня и от 5 до 8 ч. веч.
+
+В члены партіи принимаются только по рекомендаціи одного из членов партіи и своего проф. союза.
+
+◆ Секретаріат Соц.-Дем. Польши и Литвы находится во Дворцѣ, комната № 9 Дежурства ежедневно с 7 до 8¹/₂ ч. веч.
+
+Секретаріат военной организаціи при К. К. Р. С.-Д. Р. П. находится во дворцѣ, комната № 9. Дежурство ежедневно от 5—8 ч. веч.
+
+В члены организаціи принимаются по рекомендаціи члена партіи.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170709-i067-p01-r006" type="article" custom="readingOrder {index:5;} structure {type:article;} item_id {value:kyiv1917-N07-19170709-i067-p01-a008;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="582,1913 1148,1913 1148,2805 582,2805"/>
+      <TextEquiv>
+        <Unicode>Къ выборамъ въ Городскую Думу.
+
+Товарищи рабочіе, работницы и солдаты!
+
+Берите избирательныя карточки!
+Сегодня въ квартирахъ переписныхъ районовъ начинается выдача избирательныхъ карточекъ.
+Карточки въ день выборовъ будутъ служить удостовѣреніемъ личности избирателя, и безъ нихъ избиратели не будутъ допускаться къ избирательнымъ урнамъ для подачи голоса.
+Каждый избиратель долженъ обязательно имѣть карточку.
+Кто не запасется избирательной карточкой, тотъ лишится права голоса.
+Товарищи! Спѣшите получить избирательныя карточки.
+Ни одинъ голосъ рабочихъ, работницъ и солдатъ не долженъ пропасть.
+Каждый изъ васъ съ карточкой въ рукахъ долженъ пойти 23 іюля къ урнѣ, чтобы подать свой голосъ за революціонныхъ соціалъ-демократовъ (большевиковъ), которые одни только будутъ защищать въ гор. думѣ ваши интересы.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170709-i067-p01-r007" type="article" custom="readingOrder {index:6;} structure {type:article;} item_id {value:kyiv1917-N07-19170709-i067-p01-a007;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1162,1894 1730,1894 1730,2029 1162,2029"/>
+      <TextEquiv>
+        <Unicode>Засѣданіе Комитета СЕГОДНЯ в 7 ч. веч. во дворцѣ. Просят всѣх членов комитета явиться.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170709-i067-p01-r008" type="article" custom="readingOrder {index:7;} structure {type:article;} item_id {value:kyiv1917-N07-19170709-i067-p01-a007;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1158,2042 1726,2042 1726,2218 1158,2218"/>
+      <TextEquiv>
+        <Unicode>Областная конференція Р. С.-Д. Р. П.
+откроется во вторник 11 іюля в 10 ч.
+утра в помѣщеніи Женскаго Медиц. Инст
+(территорія Александровской больницы),
+в Печерском районном клубѣ Р. С.-Д. Р. П.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170709-i067-p01-r009" type="article" custom="readingOrder {index:8;} structure {type:article;} item_id {value:kyiv1917-N07-19170709-i067-p01-a007;} part_index {value:3;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1158,2236 1722,2236 1722,2371 1158,2371"/>
+      <TextEquiv>
+        <Unicode>Товарищей делегатов пріѣзжающихъ на областную конференцію, просятъ обращаться в Кіевскій Окружной Комитетъ, Дворецъ, комн. № 9.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170709-i067-p01-r010" type="article" custom="readingOrder {index:9;} structure {type:article;} item_id {value:kyiv1917-N07-19170709-i067-p01-a008;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1156,2390 1718,2390 1718,2660 1156,2660"/>
+      <TextEquiv>
+        <Unicode>Вниманію б-ских фракцій при професс.
+союзахъ.
+Кіевскій Комитетъ предлагаетъ немедленно намѣтить по 2 кандидата от каждой фракціи в гласные Городской Думы
+Имя, отчество, фамилію, возрастъ адресъ и профессію кандидата сообщить в нашу фракцію при центр. Бюро.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170709-i067-p01-r011" type="article" custom="readingOrder {index:10;} structure {type:article;} item_id {value:kyiv1917-N07-19170709-i067-p01-a008;} part_index {value:3;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="8,2572 564,2572 564,2824 8,2824"/>
+      <TextEquiv>
+        <Unicode>К выборам в Городскую Думу.
+
+Вниманію, т.т. секретарей районных комитетов и большевистских фракцій.
+
+Комитет просит доставить в секретаріат списки кандидатов в Городскую Думу, намѣченных районами и фракціями.
+
+Комитету списки необходимо получить возможно скорѣй.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N07-19170709-i067-p01-r012" type="article" custom="readingOrder {index:11;} structure {type:article;} item_id {value:kyiv1917-N07-19170709-i067-p01-a009;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1158,2676 1718,2676 1718,2811 1158,2811"/>
+      <TextEquiv>
+        <Unicode>Скоро выборы!
+
+Товарищи! не забывайте партійных обязанностей! Приходите работать! Приносите средства.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

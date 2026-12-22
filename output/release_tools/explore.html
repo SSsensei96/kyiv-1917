@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'">
+<title>Kyiv 1917 · Newspaper explorer</title>
+<style>
+:root{--paper:#faf8f1;--ink:#182e2f;--muted:#536766;--green:#086355;--line:#d6d9cd;--red:#963c26;--shade:#e5eee8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.45 "Segoe UI",sans-serif}h1,h2,h3,p{margin:0}button,select,input{font:inherit;color:inherit}button,select,input:not([type=checkbox]){padding:8px 10px;border:1px solid #bdc8c1;border-radius:5px;background:#fff;min-width:0}button,summary,select,input[type=checkbox]{cursor:pointer}button:hover{border-color:var(--green);background:#eaf3ed}button:disabled{opacity:.45;cursor:default}input{accent-color:var(--green)}:focus-visible{outline:3px solid #c68c38;outline-offset:2px}
+header{background:#142f30;color:#fffaf0;padding:19px 2.6%;border-bottom:4px double #adc5b7;display:flex;justify-content:space-between;align-items:center;gap:20px}header h1{font:normal 36px/1 Georgia,serif;letter-spacing:-1.3px}header h1 i{color:#d5ae75}header small,.caps{font-size:10px;letter-spacing:1.6px;text-transform:uppercase;font-weight:700}header small{color:#b4d2c7;display:block;margin-top:7px}header button{color:white;background:transparent;border-color:#5e8076}header button:hover{background:#26504a}header .find{display:flex;flex:1;max-width:670px;gap:6px}#query{width:100%;padding:12px 16px;color:var(--ink);font-size:16px}#loading{padding:8vw;text-align:center;font-size:18px}progress{width:min(420px,90%);accent-color:var(--green)}
+#app{height:100dvh;display:flex;flex-direction:column}main{display:grid;grid-template-columns: minmax(255px,21%) minmax(315px,31%) minmax(390px,1fr);flex:1;min-height:0}aside,#results,article{min-width:0;overflow:auto;scrollbar-width:thin}aside{padding:20px 17px;background:#f2f1e9}#results{border-inline:1px solid var(--line);background:#fffefa;display:flex;flex-direction:column}article{padding:clamp(20px,2.7vw,54px);padding-top:22px}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:7px}.wrap{flex-wrap:wrap}.muted,small{color:var(--muted)}.tiny{font-size:12px}fieldset{border:0;padding:0;margin:0}aside h2{font:24px Georgia}aside h3,legend,summary{font-size:12px;font-weight:700;color:var(--green);letter-spacing:.6px;text-transform:uppercase}aside section,aside details{border-top:1px solid #cbd1c6;padding-top:13px;margin-top:14px}aside label{display:block;font-size:13px;margin-top:8px}aside select,aside input:not([type=checkbox]){width:100%;padding:6px}aside input[type=checkbox]{margin:0 8px 0 0;flex-shrink:0;width:15px;height:15px}aside .choice{display:flex;align-items:center;cursor:pointer;line-height:1.3;margin:0;padding:6px 0}.choice span{flex:1}.choice small{font-variant-numeric:tabular-nums;margin-left:6px}.choice:hover{color:var(--green)}.choice:has(:checked){color:var(--green);font-weight:700}#papers .choice{font:14px Georgia,serif}#papers .choice:has(:checked){font-weight:bold}summary{padding:2px 0 6px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#summary{padding:17px 17px 12px;background:#f2f6f2;border-bottom:1px solid var(--line)}#total{font:26px Georgia,serif}#counts{color:var(--green);margin:4px 0 12px;font-variant-numeric:tabular-nums}.primary{background:var(--green);color:white;border-color:var(--green)}.primary:hover{background:#124b40}#list{overflow:auto;flex:1}#list button{display:block;border:0;border-radius:0;border-bottom:1px solid var(--line);text-align:left;background:transparent;padding:14px 17px;width:100%;overflow-wrap:anywhere}#list button:hover{background:#f3f5ec}#list button[aria-current=true]{background:var(--shade);box-shadow:inset 4px 0 var(--green)}#list strong{font:600 16px/1.25 Georgia,serif;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:5px 0}#list .excerpt{color:var(--muted);font-size:13px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.kind{text-transform:capitalize;font-weight:600;color:var(--red)}#pager{padding:9px 14px;border-top:1px solid var(--line);background:#f5f3eb}.nav button,#pager button{padding:6px 10px}#mast{margin-top:20px;padding:14px 0 12px;border-top:3px double var(--ink);border-bottom:1px solid var(--ink);text-align:center}#mast h2{font:bold clamp(22px,2.1vw,42px)/1.1 Georgia,serif;overflow-wrap:anywhere}#mast p{font:13px/1.5 Georgia,serif;margin:7px 0 0}.tabs{display:flex;gap:16px;margin-top:18px;border-bottom:1px solid var(--line)}.tabs button{padding:8px 0;background:none;border:0;border-radius:0;border-bottom:3px solid transparent}.tabs button[aria-pressed=true]{font-weight:bold;color:var(--green);border-color:var(--green)}
+#body{font:18px/1.64 Georgia,serif;overflow-wrap:anywhere;max-width:76ch;margin:auto}#body h3{font-size:24px;line-height:1.24;margin:20px 0 12px}#body p{white-space:pre-wrap;margin:0 0 14px}#body h4{font:600 12px "Segoe UI",sans-serif;letter-spacing:.4px;color:var(--green);border-top:1px solid var(--line);padding-top:12px}#identity{overflow-wrap:anywhere;font:12px/1.55 Consolas,monospace;color:var(--muted)}#metadata{margin:16px 0;overflow-wrap:anywhere}#metadata p{margin:4px 0}.tag{font-size:12px;color:#89441e;background:#f5e6cf;padding:3px 6px;border-radius:4px}.hint{padding:12px 14px;margin:12px 0;background:#efece1;color:#424f49;font:13px/1.5 "Segoe UI",sans-serif}mark{background:#fbe197}dialog{border:1px solid var(--line);border-radius:9px;color:var(--ink);padding:25px;max-width:min(500px,94vw);background:var(--paper)}dialog::backdrop{background:#0f252799}dialog h2{font:25px Georgia}dialog p{margin:14px 0}dialog button{margin:3px}.empty{padding:28px}#app[hidden],[hidden]{display:none!important}
+@media(max-width:975px){#app{height:auto}header{flex-wrap:wrap}header .find{order:3;flex-basis:100%;max-width:none}main{display:block}aside{max-height:38vh;overflow:auto}#results{height:54vh}article{overflow:visible}#papers,#cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));column-gap:14px}}
+@media print{header,aside,#results,article .nav,.tabs,dialog{display:none!important}main,#app{display:block;height:auto}article{overflow:visible;padding:0}}
+</style></head><body>
+<div id="loading"><h2>Kyiv 1917</h2><p id="phase">Opening the local archive…</p><progress id="meter" max="57573" value="0"></progress><noscript>Open this file in a browser with JavaScript enabled.</noscript></div>
+<div id="app" hidden><header><div><h1>Kyiv <i>1917</i></h1><small>Seven newspapers · digital reading room</small></div>
+<div class="find"><input id="query" type="search" placeholder="Search normalized text, headline or item ID…" aria-label="Search normalized text, headline or ID"><button id="search">Search</button></div><button id="guide">Reader’s guide</button></header>
+<main><aside><div class="flex"><h2>Filters</h2><button id="reset">Reset all</button></div>
+<section><h3>Newspapers</h3><div id="papers"></div><label>Language<select id="lang"><option value="">Both languages</option><option value="ru">Russian</option><option value="uk">Ukrainian</option></select></label></section>
+<section><h3>Genre</h3><label>Classification<select id="method"><option value="8">Helium · inferred</option><option value="9">Rules · original</option></select></label><div id="cats"></div></section>
+<section><h3>Issue and date</h3><label>Calendar<select id="calendar"><option value="3">Julian · Old Style</option><option value="4">Gregorian · New Style</option></select></label>
+<label>From<input id="from" type="date"></label><label>Through<input id="through" type="date"></label>
+<label>Edition<select id="edition"><option value="">All editions</option><option>regular</option><option>morning</option><option>evening</option></select></label>
+<div class="pair"><label>Issue no.<input id="issue" type="number" min="0" placeholder="Any"></label><label>Page<input id="page" type="number" min="1" placeholder="Any"></label></div>
+<label>Dating<select id="dating"><option value="">All dates</option><option value="dated">Dated only</option><option value="unknown">Undated only</option></select></label></section>
+<section><h3>Text quality</h3><label>Helium flags<select id="flags"><option value="">All items</option><option value="clean">Unflagged only</option><option value="any">Any flag</option><option value="1">Mixed genres</option><option value="2">Boundary problem</option><option value="4">Uncertain</option></select></label>
+<label>Label agreement<select id="agree"><option value="">Any</option><option value="same">Both agree</option><option value="diff">Labels differ</option></select></label>
+<div class="pair"><label>Min. words<input type="number" id="min" min="0"></label><label>Max. words<input type="number" id="max" min="0"></label></div></section>
+<details><summary>Source &amp; coverage</summary>
+<label>Issue diagnostics<select id="quality"><option value="">All issues</option><option>pass</option><option>warn</option></select></label>
+<label>Page evidence<select id="coverage"><option value="">All pages</option><option value="located">Scan locator recorded</option><option value="missing">No scan locator</option><option value="ref">49 benchmark pages</option><option value="fail">Diplomatic API failure</option><option value="cut">Diplomatic cut marker</option><option value="illegible">Illegible marker in item</option></select></label>
+<label>Political affiliation<select id="politics"><option value="">All affiliations</option></select></label></details>
+<p class="tiny muted" style="margin-top:16px">Release candidate 1.0 · Offline<br>Unselected groups include every value. Counts show all active filters except the group being counted.</p></aside>
+<section id="results"><div id="summary"><div class="flex"><h2 id="total"></h2><button class="primary" id="export">Export</button></div><p id="counts" aria-live="polite"></p><div class="flex"><span class="tiny muted" id="mode"></span><select id="sort" aria-label="Sort results"><option value="early">Oldest first</option><option value="late">Newest first</option><option value="long">Longest first</option><option value="short">Shortest first</option><option value="source">Source order</option></select></div></div>
+<div id="list"></div><div id="pager" class="flex"><button id="prev">← Prev</button><span id="range" class="tiny"></span><button id="next">Next →</button></div></section>
+<article id="article"><div class="nav flex wrap"><button id="back">← Previous</button><button id="whole">View issue</button><button id="forward">Next →</button></div>
+<div id="mast"><h2 id="paper"></h2><p id="dateline"></p></div>
+<div class="tabs"><button id="single">Item</button><button id="pageText">Full page</button><button id="dip">Diplomatic page</button></div>
+<div id="metadata"></div><div id="body"></div></article></main></div>
+<dialog id="help"><h2>Using the reading room</h2><p>Select one or more titles or genres. Choices in one group combine with “or”. Different filters combine with “and”. Enter a phrase in Russian or Ukrainian for a case-insensitive literal search. Search uses normalized item text and IDs. Try <b>Київ</b> or <b>Киев</b>.</p><p>Dates include both endpoints. Switching calendars clears the range. An undated issue appears when the range is empty. Page numbers follow the digital inventory.</p><p>Full page and Diplomatic page show context beyond your filters. The diplomatic reading copy preserves historical spellings and can contain overlaps and omissions. It is separate from reviewed reference regions. Locators refer to the research collection. Images are excluded.</p><p>Helium is the default classifier. Genre labels and flags are estimates. Compare with the original rules, especially for chronicles. Exports include all matches, not just the visible page. Metadata CSV escapes spreadsheet formula prefixes.</p><form method="dialog"><button class="primary">Close guide</button></form></dialog>
+<dialog id="out"><h2>Export all matches</h2><p id="exportCount"></p><p>Choose a format. Large files may take a moment.</p><button data-out="csv">Metadata CSV</button><button data-out="jsonl">JSONL with text</button><button data-out="txt">Reading text</button><form method="dialog"><button>Close</button></form></dialog>
+<script type="application/json" id="payload">@@CHUNKS@@</script>
+<script type="application/json" id="pages">@@PAGES@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), titles=@@TITLES@@, papers=Object.fromEntries(titles.map(t=>[t.title_id,t]));
+const cats=['article','telegram','chronicle','advertisement','obituary','service','masthead'];
+const per=30, data=[];let pageMap, hits=[],at=0,start=0,tab='single',term='',timer,epoch=0;
+const num=n=>n.toLocaleString('en-US'), value=id=>$(id).value, itemTitle=r=>r[0].slice(9,12), issueId=r=>r[0].split('-p')[0], pageId=r=>r[0].split('-a')[0];
+const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const genre=r=>r[+value('method')],date=r=>r[+value('calendar')]||'Undated', nats=(a,b)=>a<b?-1:a>b?1:0;
+const byPage=new Map();
+function matchText(s){
+ if(!term)return esc(s);
+ const i=s.toLowerCase().indexOf(term);
+ return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+term.length))+'</mark>'+esc(s.slice(i+term.length))
+}
+async function inflate(s){
+ const bytes=Uint8Array.from(atob(s),z=>z.charCodeAt(0));
+ return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json()
+}
+function addChoices(id,choices){
+ $(id).innerHTML=choices.map(([key,label,tip])=>'<label class="choice" title="'+esc(tip)+'"><input type="checkbox" value="'+key+'"><span>'+esc(label)+'</span><small id="ct_'+key+'"></small></label>').join('')
+}
+function checked(id){return new Set(Array.from($(id).querySelectorAll('input:checked'),x=>x.value))}
+function current(){
+ let o={};
+ for(const id of ['lang','edition','issue','page','from','through','min','max','flags','coverage','agree','quality','dating','politics','sort','calendar','method'])o[id]=value(id);
+ o.q=value('query').trim().toLowerCase();o.p=checked('papers');o.g=checked('cats');return o
+}
+function passes(r,f){
+ const t=papers[itemTitle(r)],d=r[f.calendar];
+ if(f.lang&&f.lang!==t.language_iso||f.politics&&f.politics!==t.title_id||f.edition&&r[11]!==f.edition||f.quality&&r[12]!==f.quality)return false;
+ if(f.issue!==''&&r[5]!==+f.issue||f.page!==''&&r[6]!==+f.page||f.min&&r[7]<+f.min||f.max&&r[7]>+f.max)return false;
+ if(f.from&&(!d||d<f.from)||f.through&&(!d||d>f.through)||f.dating==='unknown'&&d||f.dating==='dated'&&!d)return false;
+ if(f.flags==='clean'?r[10]!==0:f.flags==='any'?!r[10]:f.flags&&!(r[10]&+f.flags))return false;
+ if(f.agree&&(r[8]===r[9])!==(f.agree==='same'))return false;
+ if(f.coverage&&!({located:r[13],missing:!r[13],ref:r[14],fail:r[15],cut:r[16],illegible:r[17]})[f.coverage])return false;
+ return !f.q||r[0].toLowerCase().includes(f.q)||r[1].toLowerCase().includes(f.q)||r[2].toLowerCase().includes(f.q)
+}
+function selectRows(f){
+ let a=[],counts={},words=0,issues=new Set(),pages=new Set();
+ for(let r of data){
+  if(!passes(r,f))continue;
+  const t=itemTitle(r),g=r[f.method],okT=!f.p.size||f.p.has(t),okG=!f.g.size||f.g.has(g);
+  if(okT)counts[g]=(counts[g]||0)+1;if(okG)counts[t]=(counts[t]||0)+1;
+  if(okT&&okG){a.push(r);words+=r[7];issues.add(issueId(r));pages.add(pageId(r))}
+ }
+ if(f.sort!=='source')a.sort((x,y)=>{
+  if(f.sort==='long'||f.sort==='short')return (f.sort==='long'?-1:1)*(x[7]-y[7]);
+  return (!x[3])-(!y[3])||(f.sort==='late'?-1:1)*nats(x[3],y[3])||nats(x[0],y[0])
+ });
+ return {a,counts,words,issues:issues.size,pages:pages.size}
+}
+function apply(){
+ clearTimeout(timer);
+ const f=current(),result=selectRows(f);term=f.q;hits=result.a;at=start=0;tab='single';
+ for(let k of [...cats,...Object.keys(papers)])$('ct_'+k).textContent=num(result.counts[k]||0);
+ $('total').textContent=num(hits.length)+' items';
+ $('counts').textContent=num(result.words)+' words · '+num(result.issues)+' issues · '+num(result.pages)+' pages';
+ $('mode').textContent=(f.method==='8'?'Helium':'Rules')+' · '+(f.calendar==='3'?'Old Style':'New Style');
+ $('export').disabled=!hits.length;drawList();show()
+}
+function drawList(){
+ let s=hits.slice(start,start+per);
+ $('list').innerHTML=s.length?s.map((r,i)=>{
+ let title=r[1]||r[2].trim().split('\n')[0].slice(0,112)||r[0];
+ let raw=r[2],pos=term?raw.toLowerCase().indexOf(term):-1;
+ let desc=pos>=0?raw.slice(Math.max(0,pos-44),pos+140):raw.slice(raw.startsWith(title)?title.length:0).trim().slice(0,150);
+ return '<button data-index="'+(start+i)+'" aria-current="'+(at===start+i)+'"><div class="flex tiny"><b>'+esc(papers[itemTitle(r)].title_translit)+'</b><span>'+esc(date(r))+'</span></div><strong>'+matchText(title.slice(0,165))+'</strong><div class="excerpt">'+matchText(desc)+'</div><div class="flex tiny" style="margin-top:7px"><span class="kind">'+genre(r)+'</span><span class="muted">№ '+r[5]+' · p. '+r[6]+' · '+num(r[7])+' words</span></div></button>'
+ }).join(''):'<div class="empty">No matching items. Clear a filter or try another spelling.</div>';
+ $('list').scrollTop=0;$('prev').disabled=start===0;$('next').disabled=start+per>=hits.length;
+ $('range').textContent=hits.length?num(start+1)+'–'+num(start+s.length)+' of '+num(hits.length):'0 items'
+}
+function select(i){
+ if(!hits[i])return;
+ at=i;tab='single';
+ if(i<start||i>=start+per){start=Math.floor(i/per)*per;drawList()}
+ for(let b of $('list').querySelectorAll('button')){
+  b.setAttribute('aria-current',+b.dataset.index===i);
+  if(+b.dataset.index===i&&innerWidth>975)b.scrollIntoView({block:'nearest'})
+ }
+ show();if(innerWidth<=975)$('article').scrollIntoView({block:'start'})
+}
+async function show(){
+ const token=++epoch,r=hits[at],body=$('body');$('article').hidden=!r;if(!r)return;
+ $('article').scrollTop=0;
+ const t=papers[itemTitle(r)],id=pageId(r);
+ $('paper').textContent=t.title_original;
+ $('dateline').textContent='№ '+r[5]+'   ·   '+(r[3]?r[3]+' OS   /   '+r[4]+' NS':'Undated')+'   ·   '+r[11]+'   ·   p. '+r[6];
+ $('back').disabled=at===0;$('forward').disabled=at===hits.length-1;
+ for(let x of ['single','pageText','dip'])$(x).setAttribute('aria-pressed',x===tab);
+ let badges=['Mixed','Boundary','Uncertain'].map((a,i)=>r[10]&(1<<i)?'<span class="tag">'+a+'</span>':'').join(' ');
+ $('metadata').innerHTML=(tab==='single'?'<div class="flex wrap"><span><b class="kind">'+genre(r)+'</b> · '+num(r[7])+' words</span><span>'+badges+'</span></div>':'<b>Full page context · outside item filters</b>')+
+ '<details><summary style="margin-top:12px">Record &amp; provenance</summary><div id="identity">'+esc(tab==='single'?r[0]:id)+'</div><p>'+esc(t.political_affiliation)+' · '+t.language_iso+'</p><p>'+esc(t.archive_source)+' · '+esc(t.orthography_layer)+'</p>'+
+ (tab==='single'?'<p>Helium <b>'+r[8]+'</b> · Rules <b>'+r[9]+'</b> · Illegible markers '+r[17]+'</p>':'')+
+ '<p>Issue check '+r[12]+' · '+(r[14]?'Benchmark page':'Outside benchmark')+'</p><p>Scan locator · '+esc(r[13]||'None recorded')+'</p><p>Historical page · '+r[15]+' failed slices · '+r[16]+' cut markers</p></details>';
+ function item(r){let h=r[1],str=r[2];if(h&&str.startsWith(h))str=str.slice(h.length).trimStart();return (h?'<h3>'+matchText(h)+'</h3>':'')+'<p>'+matchText(str)+'</p>'}
+ if(tab==='single')body.innerHTML=item(r);
+ if(tab==='pageText')body.innerHTML=byPage.get(id).map(x=>'<h4>'+esc(x[0])+' · '+genre(x)+(x===r?' · SELECTED':'')+'</h4>'+item(x)).join('');
+ if(tab==='dip'){
+  body.textContent='Opening historical transcription…';
+  try{
+   if(!pageMap){pageMap=JSON.parse($('pages').textContent);$('pages').remove()}
+   const slices=await inflate(pageMap[id]);if(token!==epoch)return;
+   body.innerHTML='<div class="hint">Diplomatic reading copy · v2. Source order with exact overlaps trimmed. These are OCR slices, not independently verified text.</div>'+slices.map(([k,s,f,cut,over])=>'<h4>'+esc(k)+(f?' · API failure':'')+(cut?' · Cut marker':'')+(over?' · '+over+' overlap tokens removed':'')+'</h4><p>'+esc(s||'No surviving text in this slice.')+'</p>').join('')
+  }catch{if(token===epoch)body.textContent='This page could not be decoded. See prereform/reading_v2.'}
+ }
+}
+function clearFilters(){
+ for(let i of document.querySelectorAll('aside input')){if(i.type==='checkbox')i.checked=false;else i.value=''}
+ for(let s of document.querySelectorAll('aside select'))s.selectedIndex=0;
+ $('query').value='';$('sort').selectedIndex=0
+}
+function exportRow(r){
+ return {item_id:r[0],issue_id:issueId(r),page_id:pageId(r),title_id:itemTitle(r),newspaper:papers[itemTitle(r)].title_original,language:papers[itemTitle(r)].language_iso,date_julian:r[3],date_gregorian:r[4],issue_number:r[5],edition:r[11],page:r[6],word_count:r[7],item_type_helium:r[8],item_type_regex:r[9],mixed:r[10]&1,boundary:(r[10]>>1)&1,uncertain:(r[10]>>2)&1,quality_tier:r[12],scan_locator:r[13],benchmark_page:r[14],failed_slices:r[15],cut_markers:r[16],illegible_count:r[17],headline:r[1]}
+}
+function download(format){
+ const csvcell=x=>{let s=String(x);if(/^\s*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'};
+ let pieces=[],s=format==='csv'?'\uFEFF'+Object.keys(exportRow(hits[0])).join(',')+'\r\n':'';
+ for(let r of hits){
+  if(format==='csv')s+=Object.values(exportRow(r)).map(csvcell).join(',')+'\r\n';
+  if(format==='jsonl')s+=JSON.stringify({...exportRow(r),text:r[2]})+'\n';
+  if(format==='txt')s+=r[0]+' | '+papers[itemTitle(r)].title_original+' | '+genre(r)+'\n'+r[2]+'\n\n';
+  if(s.length>500000){pieces.push(new Blob([s]));s=''}
+ }
+ pieces.push(s);
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(pieces,{type:format==='csv'?'text/csv;charset=utf-8':'text/plain;charset=utf-8'}));a.download='Kyiv1917_'+hits.length+'_'+(value('method')==='8'?'Helium':'Rules')+'.'+format;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000);$('out').close()
+}
+async function init(){
+ addChoices('papers',titles.map(t=>[t.title_id,t.title_original,t.title_translit+' · '+t.political_affiliation]));
+ addChoices('cats',cats.map(g=>[g,g==='obituary'?'Obituaries':g[0].toUpperCase()+g.slice(1)+'s',g]));
+ titles.forEach(t=>$('politics').add(new Option(t.political_affiliation,t.title_id)));
+ let chunks=JSON.parse($('payload').textContent);$('payload').remove();
+ for(let i=0;i<chunks.length;i++){
+  for(let r of await inflate(chunks[i])){
+   data.push(r);const p=pageId(r);if(!byPage.has(p))byPage.set(p,[]);byPage.get(p).push(r)
+  }
+  chunks[i]=null;$('meter').value=data.length;$('phase').textContent=num(data.length)+' of 57,573 items loaded'
+ }
+ if(data.length!==57573||byPage.size!==3519)throw Error('Inventory mismatch');
+ document.querySelector('aside').onchange=e=>{if(e.target.id==='calendar')$('from').value=$('through').value='';apply()};
+ $('sort').onchange=apply;$('query').oninput=()=>{clearTimeout(timer);timer=setTimeout(apply,350)};
+ $('search').onclick=apply;$('query').onkeydown=e=>{if(e.key==='Enter')apply()};
+ $('reset').onclick=()=>{clearFilters();apply()};$('guide').onclick=()=>$('help').showModal();
+ $('list').onclick=e=>{const b=e.target.closest('button');if(b)select(+b.dataset.index)};
+ $('back').onclick=()=>select(at-1);$('forward').onclick=()=>select(at+1);
+ $('prev').onclick=()=>select(Math.max(0,start-per));$('next').onclick=()=>select(start+per);
+ for(let id of ['single','pageText','dip'])$(id).onclick=()=>{tab=id;show()};
+ $('whole').onclick=()=>{const r=hits[at];clearFilters();$('query').value=issueId(r)+'-p';apply();if(innerWidth<=975)$('results').scrollIntoView()};
+ $('export').onclick=()=>{$('exportCount').textContent=num(hits.length)+' items · '+$('counts').textContent;$('out').showModal()};
+ document.querySelectorAll('[data-out]').forEach(b=>b.onclick=()=>download(b.dataset.out));
+ $('loading').hidden=true;$('app').hidden=false;apply()
+}
+init().catch(e=>{$('app').hidden=true;$('loading').hidden=false;$('phase').textContent='Unable to open the archive. Use a current desktop browser with gzip decompression support and sufficient memory. '+e.message})
+</script></body></html>

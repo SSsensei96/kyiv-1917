@@ -1,0 +1,51 @@
+sample_idx	title_id	source_filename	page_num	first_seen_page	kind	classification	removed_chars	found_in_original	first_copy_preserved	preview
+1	N01	N01_1917-03-06_Issue065.md	3	3	multi_block(4)	same_page_slice_overlap	832	true	true	Назначенное на вчера заседание исторического общества Нестора-Летописца не могло состояться, так как
+2	N01	N01_1917-03-12_Issue071.md	4	4	multi_block(4)	same_page_slice_overlap	3359	true	true	— **Цены на муку и хлеб.** Уполномоченный по продовольствию сообщает об установлении следующих цен н
+3	N01	N01_1917-03-03_Issue062.md	1	1	single_block	same_page_slice_overlap	208	true	true	Жизнь так изменчива, так причудливы её изгибы, что действительность во много раз может опередить вся
+4	N01	N01_1917-03-06_Issue065.md	3	3	multi_block(2)	same_page_slice_overlap	267	true	true	## Телеграмма ген. Брусилова.
+5	N01	N01_1917-03-12_Issue071.md	4	4	multi_block(4)	same_page_slice_overlap	986	true	true	— **Прошение об отставке.** Киевский губернский предводитель дворянства Ф. Н. Безак подал прошение о
+6	N01	N01_1917-03-06_Issue065.md	3	3	multi_block(2)	same_page_slice_overlap	521	true	true	## Призыв профессоров и младших преподавателей киевских высших женских курсов.
+7	N01	N01_1917-03-12_Issue071.md	4	4	single_block	same_page_slice_overlap	322	true	true	— **К отмене смертной казни.** Вчера и. о. гор. головы И. Ф. Страдомский, согласно постановлению гор
+8	N01	N01_1917-03-12_Issue071.md	4	4	multi_block(4)	same_page_slice_overlap	1790	true	true	— **В городской милиции.** В изменение прежнего распоряжения сим оповещаю население г. Киева, что с 
+9	N01	N01_1917-03-12_Issue071.md	4	4	multi_block(4)	same_page_slice_overlap	3359	true	true	— **Цены на муку и хлеб.** Уполномоченный по продовольствию сообщает об установлении следующих цен н
+10	N01	N01_1917-03-08_Issue067.md	3	3	single_block	same_page_slice_overlap	211	true	true	МОСКВА, 7 марта. Произведен обыск в помещении монархического союза русских людей. Председатель Кельц
+11	N01	N01_1917-03-12_Issue071.md	4	4	multi_block(4)	same_page_slice_overlap	1790	true	true	— **В городской милиции.** В изменение прежнего распоряжения сим оповещаю население г. Киева, что с 
+12	N01	N01_1917-03-04_Issue063.md	2	2	multi_block(2)	same_page_slice_overlap	358	true	true	**— Количество выпущенного для продажи мяса.** Сегодня, 4 марта, на киевский рынок выпущено 1800 пуд
+13	N01	N01_1917-03-06_Issue065.md	3	3	multi_block(4)	same_page_slice_overlap	577	true	true	## Упразднение губернского жандармского управления.
+14	N01	N01_1917-03-12_Issue071.md	4	4	single_block	same_page_slice_overlap	322	true	true	— **К отмене смертной казни.** Вчера и. о. гор. головы И. Ф. Страдомский, согласно постановлению гор
+15	N01	N01_1917-03-04_Issue063.md	2	2	multi_block(4)	same_page_slice_overlap	270	true	true	---
+16	N01	N01_1917-03-12_Issue071.md	4	4	multi_block(4)	same_page_slice_overlap	986	true	true	— **Прошение об отставке.** Киевский губернский предводитель дворянства Ф. Н. Безак подал прошение о
+17	N02	N02_1917-10-28_Issue260.md	2	2	multi_block(4)	same_page_slice_overlap	3431	true	true	## НАСТРОЕНИЕ В ПЕТРОГРАДЕ.
+18	N02	N02_1917-09-19_Issue226.md	2	2	multi_block(3)	same_page_slice_overlap	939	true	true	— В Астрахани, по полученным сведениям, совет рабочих и солдатских депутатов взял власть в свои руки
+19	N02	N02_1917-08-31_Issue212.md	3	3	multi_block(2)	same_page_slice_overlap	1267	true	true	## ДЕЙСТВУЮЩАЯ АРМИЯ, 30 августа. В ставке главнокомандующего армиями юго-западного фронта в настоящ
+20	N02	N02_1917-09-28_Issue234.md	1	1	single_block	same_page_slice_overlap	244	true	true	> Вышла из печати и поступила в продажу брошюра > **„Новые правила правописания“.** > Согласно после
+21	N02	N02_1917-10-04_Issue239.md	4	4	single_block	same_page_slice_overlap	789	true	true	## Охрана свободы печати. ПЕТРОГРАД, 2 октября. На общем собрании всероссийского общества редакторов
+22	N02	N02_1917-09-16_Issue224.md	1	1	multi_block(4)	same_page_slice_overlap	688	true	true	## Хлебная катастрофа. **II *).**
+23	N02	N02_1917-08-06_Issue191.md	2	2	multi_block(4)	same_page_slice_overlap	412	true	true	Г. Гершторн предлагает принять резолюцию, разрешающую соединение списков с партией соц.-рев. и други
+24	N02	N02_1917-10-01_Issue237.md	3	3	multi_block(3)	same_page_slice_overlap	1711	true	true	## К облаве в кафе. *(От наш. корреспонд.).* ОДЕССА, 29 сентября. Исполнительный комитет совета рабо
+25	N02	N02_1917-06-21_Issue152.md	3	3	multi_block(2)	same_page_slice_overlap	580	true	true	Лица, состоящие на военной службе, принимают участие в выборах на общих основаниях.
+26	N02	N02_1917-07-29_Issue184.md	4	4	single_block	same_page_slice_overlap	244	true	true	### К стокгольмской конференции. ЛОНДОН, 26 июля. Агентство Рейтера опровергает слухи о том, будто п
+27	N02	N02_1917-09-16_Issue224.md	1	1	multi_block(4)	same_page_slice_overlap	1496	true	true	Как указывалось в прошлой статье, некоторые комитеты отбирают без разрешения уездных управ все запас
+28	N02	N02_1917-10-15_Issue249.md	2	2	multi_block(2)	same_page_slice_overlap	1326	true	true	> ◆ **Киевские советы р. и с. д. о парижской конференции.** Исполнительные комитеты киевских советов
+29	N02	N02_1917-10-15_Issue249.md	2	2	multi_block(4)	same_page_slice_overlap	1793	true	true	Прекращение движения пассажирских поездов на юго-зап. железных дорогах пока не распространяется на п
+30	N02	N02_1917-09-02_Issue214.md	4	4	multi_block(2)	same_page_slice_overlap	1139	true	true	ПЕТРОГРАД, 1 сентября. Относительно ухода Савинкова передают, что ближайшей причиной его ухода явило
+31	N02	N02_1917-09-26_Issue104.md	8	8	multi_block(4)	same_page_slice_overlap	2321	true	true	...леграмм петроградского телеграфного агентства о грандиозных первомайских демонстрациях, поместил 
+32	N02	N02_1917-10-11_Issue117.md	3	3	multi_block(4)	same_page_slice_overlap	1097	true	true	Разбойник не сдавался. Команда милиционеров, с завед. участком лукьяновского района Быховским во гла
+33	N03	N03_1917-10-29_Issue175.md	7	3	single_block	cross_page_duplicate_block	207	true	true	Всеросійський комітет рятування закликає: не визнавайте влади насильників, не виконуйте їхніх наказі
+34	N03	N03_1917-08-04_Issue105.md	7	3	multi_block(2)	cross_page_duplicate_block	303	true	true	Доки прибули викликані по телефону пожарні, то крам в магазині мало не весь уже згорів. Ледве вдалос
+35	N03	N03_1917-10-29_Issue175.md	6	2	single_block	cross_page_duplicate_block	378	true	true	Одні з промовців казали, що треба далі провадити ту чергову роботу з’їзду, для якої делегати зібрали
+36	N03	N03_1917-09-01_Issue126.md	8	4	single_block	cross_page_duplicate_block	218	true	true	IV. Волостне Земство має свій шкільний відділ, котрий дбає про матеріяльний стан шкіл і закладання ї
+37	N03	N03_1917-08-04_Issue105.md	7	3	single_block	cross_page_duplicate_block	226	true	true	### В справі доповнення Центральної Ради. В звязку з скликанням на 5 серпня шостої сесії Центральної
+38	N03	N03_1917-10-29_Issue175.md	6	2	single_block	cross_page_duplicate_block	233	true	true	С. Петлюра говорив з приводу арешту українськими вояками краєвого революційного комітету і зазначува
+39	N03	N03_1917-10-29_Issue175.md	6	2	multi_block(4)	cross_page_duplicate_block	1111	true	true	Розповідаючи далі про переговори комітету з штабом округи, М. Порш зауважив, що поводження комісара 
+40	N03	N03_1917-09-01_Issue126.md	7	3	multi_block(4)	cross_page_duplicate_block	523	true	true	Генерал-од-інфантерії Лавр Корнілов звільняється з посади Верховного Головнокомандуючого і оддається
+41	N03	N03_1917-08-06_Issue107.md	6	2	multi_block(3)	cross_page_duplicate_block	367	true	true	Всіх промовців збори вітають оплесками. Особливо щиро вітали покликами „Слава“ Сиркіна, Рудницького 
+42	N03	N03_1917-10-29_Issue175.md	8	4	multi_block(4)	cross_page_duplicate_block	263	true	true	Хотілось би загризтись із нашими українськими рецензентами з приводу їх докорів „Національному Театр
+43	N03	N03_1917-09-01_Issue126.md	6	2	multi_block(4)	cross_page_duplicate_block	708	true	true	Далі Чернов закликає селян не дивуватись і не турбуватись тим, що він виходить зо складу тимчасового
+44	N03	N03_1917-09-01_Issue126.md	6	2	multi_block(3)	cross_page_duplicate_block	577	true	true	Балтійський флот разом з залогами одностайно приєднався до тимчасового правительства.
+45	N03	N03_1917-09-01_Issue126.md	6	2	single_block	cross_page_duplicate_block	271	true	true	Взагалі вражіння д. Дорошенка таке, що Тимчасове Правительство в переважній більшости — ставиться до
+46	N03	N03_1917-10-29_Issue175.md	7	3	single_block	cross_page_duplicate_block	267	true	true	— Кажуть, що большевики несуть безлад, — а Керенський дав лад? — каже далі промовець... В Петербурзі
+47	N03	N03_1917-10-29_Issue175.md	6	2	multi_block(3)	cross_page_duplicate_block	436	true	true	Коли вияснилось, що Краєвий Комітет не має змоги здійснити цих домагань, то члени комітету українськ
+48	N03	N03_1917-08-04_Issue105.md	6	2	multi_block(4)	cross_page_duplicate_block	304	true	true	---
+49	N02	N02_1917-10-11_Issue117.md	3	3	single_block	same_page_slice_overlap	209	true	true	> Киевский военный республиканский союз. Общее собрание членов союза 11-го октября, в 8 час. веч. в 
+50	N02	N02_1917-10-11_Issue117.md	6	6	multi_block(3)	same_page_slice_overlap	604	true	true	„Принимая во внимание: 1) важность участия революционной армии в борьбе трудового народа за его идеа

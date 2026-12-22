@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+    <Creator>KyivPress1917-Tier2-Pipeline</Creator>
+    <Created>2026-12-03T18:40:18Z</Created>
+    <LastChange>2026-12-07T10:31:39Z</LastChange>
+    <Comments>page_id=kyiv1917-N04-19171027-i145-p04; verified=true</Comments>
+  </Metadata>
+  <Page imageFilename="kyiv1917-N04-19171027-i145-p04.jpg" imageWidth="1600" imageHeight="2400">
+    <ReadingOrder>
+      <OrderedGroup id="ro_main" caption="Regions reading order">
+        <RegionRefIndexed index="0" regionRef="kyiv1917-N04-19171027-i145-p04-r001"/>
+        <RegionRefIndexed index="1" regionRef="kyiv1917-N04-19171027-i145-p04-r002"/>
+        <RegionRefIndexed index="2" regionRef="kyiv1917-N04-19171027-i145-p04-r003"/>
+        <RegionRefIndexed index="3" regionRef="kyiv1917-N04-19171027-i145-p04-r004"/>
+        <RegionRefIndexed index="4" regionRef="kyiv1917-N04-19171027-i145-p04-r005"/>
+        <RegionRefIndexed index="5" regionRef="kyiv1917-N04-19171027-i145-p04-r006"/>
+        <RegionRefIndexed index="6" regionRef="kyiv1917-N04-19171027-i145-p04-r007"/>
+        <RegionRefIndexed index="7" regionRef="kyiv1917-N04-19171027-i145-p04-r008"/>
+        <RegionRefIndexed index="8" regionRef="kyiv1917-N04-19171027-i145-p04-r016"/>
+        <RegionRefIndexed index="9" regionRef="kyiv1917-N04-19171027-i145-p04-r017"/>
+        <RegionRefIndexed index="10" regionRef="kyiv1917-N04-19171027-i145-p04-r009"/>
+        <RegionRefIndexed index="11" regionRef="kyiv1917-N04-19171027-i145-p04-r019"/>
+        <RegionRefIndexed index="12" regionRef="kyiv1917-N04-19171027-i145-p04-r022"/>
+        <RegionRefIndexed index="13" regionRef="kyiv1917-N04-19171027-i145-p04-r023"/>
+        <RegionRefIndexed index="14" regionRef="kyiv1917-N04-19171027-i145-p04-r024"/>
+        <RegionRefIndexed index="15" regionRef="kyiv1917-N04-19171027-i145-p04-r025"/>
+        <RegionRefIndexed index="16" regionRef="kyiv1917-N04-19171027-i145-p04-r026"/>
+        <RegionRefIndexed index="17" regionRef="kyiv1917-N04-19171027-i145-p04-r027"/>
+        <RegionRefIndexed index="18" regionRef="kyiv1917-N04-19171027-i145-p04-r028"/>
+        <RegionRefIndexed index="19" regionRef="kyiv1917-N04-19171027-i145-p04-r029"/>
+        <RegionRefIndexed index="20" regionRef="kyiv1917-N04-19171027-i145-p04-r030"/>
+        <RegionRefIndexed index="21" regionRef="kyiv1917-N04-19171027-i145-p04-r031"/>
+      </OrderedGroup>
+    </ReadingOrder>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r001" type="masthead" custom="readingOrder {index:0;} structure {type:masthead;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="109,72 1488,72 1488,98 109,98"/>
+      <TextEquiv>
+        <Unicode>4 145. Н А Р О Д Н Я   В О Л Я</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r002" type="article" custom="readingOrder {index:1;} structure {type:article;} item_id {value:kyiv1917-N04-19171027-i145-p04-a002;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="61,122 1534,122 1534,274 61,274"/>
+      <TextEquiv>
+        <Unicode>Товариші-селяне, робітники і військові! Коли Вам остогидла війна, коли Ви хочете, щоб як найшвидче війна скінчилась та щоб при підписанню миру не було покривджено нашого украінського народу, голосуйте за Украінські соціялістичні списки, які ідуть на Київщині під № 1, на Поділлю під № 1, на Саратовщині № 3, на Таврії під № 4, на Катеринославщині під № 5, на Харківщині під № 5, на Полтавщині під № 8, на Чернигівщині під № 10, на Волині під № 11.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r003" type="article" custom="readingOrder {index:2;} structure {type:article;} item_id {value:kyiv1917-N04-19171027-i145-p04-a002;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="62,290 424,290 424,516 62,516"/>
+      <TextEquiv>
+        <Unicode>Кірієнко касує дозвіл временного правительства.
+
+Коли учора генеральний писар Лотоцький прийшов до телеграфу прямого проводу — щоб розмовляти з Временним правительством і показав на це дозвіл правительства, прислужники Кірієнка заявили, що цей дозвіл Кірієнко скасував.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r004" type="article" custom="readingOrder {index:3;} structure {type:article;} item_id {value:kyiv1917-N04-19171027-i145-p04-a002;} part_index {value:3;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="62,526 418,526 418,790 62,790"/>
+      <TextEquiv>
+        <Unicode>Комітет Ради робочих і салдацьких депутатів проти Кірієнка.
+
+При Київській Раді робочих і салдатських депутатів заклався Комітет охорони революції, вложений з шести душ (3 большевиків і 3 соц. революціонерів.) Цей Комітет підлягає приказам Краєвого Комітету охорони революції при Центральний Раді. Комітет видав приказ до Київського гарнізону, щоб Київські салдати не слухались тих приказів, які командующий округою або Кірієнко видадуть без згоди Комітету.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r005" type="article" custom="readingOrder {index:4;} structure {type:article;} item_id {value:kyiv1917-N04-19171027-i145-p04-a002;} part_index {value:4;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="62,792 416,792 416,1286 62,1286"/>
+      <TextEquiv>
+        <Unicode>На Харьківщині.
+
+Загальне зібрання Харьківського Губерського Громадського Комітету, обговоривши постанову Тимчасового Правительства про організацію губерського і повітових комісаріятів постановило: 1) що діяльність губерського комісаріяту була направлена не на користь трудовому населенню Харьківщини; 2) увільнити Губ. Комісаріят і на його місце вибрать новий; 3) що Губерський Комісаріят є представник революц. демократії перед Тимчасовим Правительством і відповідає перед вищими місцевими органами революційної демократії; 4) що Губ. Комісаріят вибірається революційними організаціями по свойому довірю; 5) про вибори Губ. Комісаріяту повідомляється Тимчасове Правительство через Центральну Раду; 6) щоб Губерський Комісаріят зносився з Тимчасовим Правительством через Генеральний Секретаріят Укр. Центральної Ради; 7) звернутись до Української Центр. Ради, щоб вона захищала інтереси люду на Слободській Україні; 8) щоб Комісаріят піддержував самі тісні зносини з Генеральним Секретаріятом Укр. Центр. Ради.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r006" type="article" custom="readingOrder {index:5;} structure {type:article;} item_id {value:kyiv1917-N04-19171027-i145-p04-a002;} part_index {value:5;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="61,1291 416,1291 416,1639 61,1639"/>
+      <TextEquiv>
+        <Unicode>Постанова селян.
+
+„Ми, Мало-Кручанська Селянська Громада, Пирятинського повіту, на Полтавщині на загальних зборах 14 жовтня постановили своїм найвищим органом визнавать Українську Центральну Раду і Генеральний Секретаріят, якого постанови тільки і будем виконувать. Закони, які видасть Петроградський Тимчасовий Уряд, для нас не дійсні до того часу, доки вони не пройдуть через Центральну Раду і Генеральний Секретаріят. Рішуче протестуємо проти поділу Петроградським Тимчасовим Урядом українських земель і проти затвердження не в повному складі Генерального Секретаріяту і требуємо, щоб українські землі були з'єднані, а Генеральний Секретаріят був затверджений в повному складі.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r007" type="article" custom="readingOrder {index:6;} structure {type:article;} item_id {value:kyiv1917-N04-19171027-i145-p04-a002;} part_index {value:6;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="61,1649 416,1649 416,1793 61,1793"/>
+      <TextEquiv>
+        <Unicode>Статут Вільного Козацтва.
+
+Генеральне Секретарство внутрішніх справ і виробило статут організації Вільного Козацтва.
+
+В статуті вказується:
+1) Товариство, під назвою „Вільне Козацтво закладається на Україні для об’єд-</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r008" type="article" custom="readingOrder {index:7;} structure {type:article;} item_id {value:kyiv1917-N04-19171027-i145-p04-a002;} part_index {value:7;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="434,288 789,288 789,1174 434,1174"/>
+      <TextEquiv>
+        <Unicode>нання громадян України без ріжниці національности і полу не молодше 16 років.
+
+Стоючи на грунті закріплення здобутків революції, Вільне Козацтво ставить своєю метою физичний і духовий розвиток своїх членів і підтримання спокою на Україні.
+
+Під час війни Вільне Козацтво вживає всіх заходів, щоб не був порушений порядок та спокій населення, охороняє громадян та добро жителів від знищення їх і грабування.
+
+Для здійснення своїх завдань товариство організує лекції, курси, поширює газети, журнали і взагалі літератури.
+
+Для охорони порядку і спокою організуються піші і кінні дружини козачої молоді, пожарні дружини.
+
+Всі закони і накази влади на Україні для козацтва обов'язкові і ніяких постанов, які б суперечили цим законам, козацтво встановляти не може.
+
+Віл. Коз. засновується по ініціативі не меньш 10 членів, які ствержуються волосною, або городською управою.
+
+Вільне Козацтво може бути засновано в кожному селі і городі.
+
+Справами козацької громади порядкують: а) загальні збори, б) Рада громади і в) Ревізійна комісія. Справи на загальних зборах вирішуються більшістю голосів.
+
+Громади „Вільного Козацтва“, які заснувалися по селах і містах, об'єднуються в волосні, повітові губерські громади. Волосні громади порядкують в районі волости, повітові — на повіті і губерські на цілій губернії.
+
+До муштрових сотень вписуються козаки тільки після іспиту в знанні статуту та інструкції і після приняття присяги.
+
+Кошти вільного козацтва складаються з а) членських вкладок (50 к. вступно 20 коп. щомісячно), б) жертв та субсідій і в) доходів з вистав, концертів, відчитів, видавництва і инш.
+
+Докладна інструкція для “Вільного Козацтва“ вироблена Генеральним секретарством внутрішніх справ.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r016" type="article" custom="readingOrder {index:8;} structure {type:article;} item_id {value:kyiv1917-N04-19171027-i145-p04-a003;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="432,1200 787,1200 787,1366 432,1366"/>
+      <TextEquiv>
+        <Unicode>Товариші Полтавці! Список кандідатів до Всеросійських Установчих Зборів по Полтавщині іде під № 8. Всі товариші селяне, робітники і салдати голосують на Полтавщині тільки за список Украінської Селянської Спілки і українських соціялістів-революціонерів! За список № 8.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r017" type="telegram" custom="readingOrder {index:9;} structure {type:telegram;} item_id {value:kyiv1917-N04-19171027-i145-p04-a004;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="432,1411 790,1411 790,1788 432,1788"/>
+      <TextEquiv>
+        <Unicode>Телеграми.
+
+Воєнно-революційний комітет.
+
+МОСКВА, 25 жовтня. З Петрограду подають: Воєнно-революційний комітет установив безпреривне дежурство і тісну звязь з районними радами і військовими частями гарнізону Петрограду і околиці. При воєнно-революційнім Комітеті находяться представники від полкових комітетів.
+
+Визволення большевиків з Хрестів.
+
+МОСКВА, 25 жовтня. З Петрограду повідомляють: 25 жовтня, рано в Хрести з'явився комісар воєнно-революційного Комітету і заявив начальникові Хрестів, що по розпорядженню Петроградської Ради, большевики мають бути безпроволочно освободжені. Караул в Хрестах несуть салдати</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r009" type="telegram" custom="readingOrder {index:10;} structure {type:telegram;} item_id {value:kyiv1917-N04-19171027-i145-p04-a004;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="803,288 1162,288 1162,1783 803,1783"/>
+      <TextEquiv>
+        <Unicode>волинського полку. Комісар об'явив караульним постанову полкового комітету, в якій також домагалося визволення большевиків.
+
+Петроградська Рада прислала список людей, яких треба було випустити. Начальник хотів порозумітися в тій справі з міністром юстіції Малянтовичом, але цей нічого не відповів, після чого большевиків випущено.
+
+Захват державного банку.
+МОСКВА, 25 жовтня. З Петрограду сповіщають: 25 жовтня, коло 10 год. ранку, публики яка з'явилася, невпущено в банок. Банок оказався запертим. Матроси захватили броневик, який стояв все коло державного банку. Банок захвачено коло 5 год. ранку.
+
+Втрати Італії.
+
+МОСКВА, 25 октября. На Італійському фронті австро-германці ведуть енергійну атаку,
+Германці повідомляють, що вони з форсом перейшли річку Таляменто. Італійці збиті і одходять.
+По останнім відомостям італійці одступають на фронті завширки 200 верстов.
+Австро-германці захопили в Італії за два тижні 200.000 полоненних, 1300 гармат, а також величезну здобич, яку навіть немижливо перевести.
+
+Всеросійський з'ізд Рад Депутатів.
+
+ПЕТРОҐРАД, 25 жовтня. В 11 год. вечером відкрився всеросійський з'ізд Рад депутатів. Засідання відкрив Дан, який предложив вибрати президіум. Вибрано 14 большевиків, між ними: Леніна, Зіновєва, Троцького, Каменєва, Криленка і Колонтай, 7 соц.-рев. між иншими Камкова, Спірідонову і Местиславського. Праві соц.-рев., меньшевики і меньшевики — інтернаціоналісти відмовилися від участи в президіумі. Після затвердження президіума установлено такий порядок дня: 1) Організація власти, 2) війна і мир, 3) установчі збори.
+
+По питанні до порядку дня Мартов вказує, на необхідність приняти міри до мирного полагодження крізісу, вибрати делегацію для переговорів з иншими демократичними організаціями для принятя мір для закінчення кровопролиття. Ліві соц.-рев., соц.-демократи, обєднана єврейська соціялістична партія приєдналися до предложения Мартова. Луначарський іменем большевиків заявив, що його фракція не має нічого проти предложения Мартова.
+
+Предложення Мартова приняте одноголосно.
+
+(П. А.)
+
+В Москві не вийшли буржуазні газети.
+
+МОСКВА, 26 жовтня. Буржуазні газети не вийшли. В редакціях поперерізувано телефони. Редакції охороняють сильні військові караули. Без пропусків нікого не впускають, ані не випускають. Передають, що співробітників „Русскаго Слова“ і „Утра Россіи“ задержано в редакціях. В городі спокій. Трамваї ходять.
+
+Закриття газети „Раннее Утро“.
+
+МОСКВА, 26 жовтня. Ночию, як була вже набрана газета „Раннее Утро“, з’явився одряд салдат і показав розпорядження ради військових депутатів реквізувати друкарню і закрити газету.
+
+В Одесі.
+ОДЕСА, 25 жовтня. В звязку з Петроградськими подіями одеський гарнізон дуже</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r019" type="telegram" custom="readingOrder {index:11;} structure {type:telegram;} item_id {value:kyiv1917-N04-19171027-i145-p04-a004;} part_index {value:3;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1174,290 1531,290 1531,869 1174,869"/>
+      <TextEquiv>
+        <Unicode>схвильований. Военно-окружний комісар сповістив большевиків, що серед гарнізону пішла пропаганда жидівських погромів. Через те, можливо, коли большевики виступлять, почнеться в городі різня жидів; тоді, очевидно, ніхто не в силі спинить натовпу. Через це комісар прохає большевицький гарнізон не виступати проти Временного правительства.
+
+Відозва Балтійського флоту.
+
+МОСКВА, 25 октября. В газеті большевиків „Рабочій Путь“ поміщена відозва Балтійського флоту до „всіх рад, вірних революції, гарнізонів і флотів“. У відозві сказано:
+
+„Балтійский флот закликає усіх товаришів в цей час, коли зрадники революції разом з правительством стягають всі контр-революційні сили до Петрограду, щоб наші товариші зостались щирими, трівкими та беззавітними борцями пригнетених класів за передачу власти до рук народу.
+
+Балтійський флот не здрігнеться перед ніякою реакцією і ворогами революції“.
+
+Недостача грошей.
+
+КАЛУГА, 25 жовтня. Через недостачу дрібних грошей почта припинила видачу грошей по переводам.
+
+Вже більше місяця затримується видача волостям.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r022" type="advertisement" custom="readingOrder {index:12;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1176,907 1534,907 1534,1183 1176,1183"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r023" type="service" custom="readingOrder {index:13;} structure {type:service;} item_id {value:kyiv1917-N04-19171027-i145-p04-a012;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1195,1217 1525,1217 1525,1301 1195,1301"/>
+      <TextEquiv>
+        <Unicode>Редактор Микола Ковалевський.
+Видавці: Центр. Укр. Кооператив.
+Комітет, Укр. Селянськ. спілка.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r024" type="advertisement" custom="readingOrder {index:14;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1178,1334 1541,1334 1541,1906 1178,1906"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r025" type="advertisement" custom="readingOrder {index:15;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="58,1817 592,1817 592,1944 58,1944"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r026" type="advertisement" custom="readingOrder {index:16;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="61,1949 589,1949 589,2218 61,2218"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r027" type="advertisement" custom="readingOrder {index:17;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="608,1812 1168,1812 1168,2004 608,2004"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r028" type="advertisement" custom="readingOrder {index:18;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="608,2028 1166,2028 1166,2213 608,2213"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r029" type="advertisement" custom="readingOrder {index:19;} structure {type:advertisement;} item_id {value:;} part_index {value:1;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="1179,1915 1538,1915 1538,2206 1179,2206"/>
+      <TextEquiv>
+        <Unicode></Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r030" type="article" custom="readingOrder {index:20;} structure {type:article;} item_id {value:kyiv1917-N04-19171027-i145-p04-a012;} part_index {value:2;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="320,2230 1272,2230 1272,2263 320,2263"/>
+      <TextEquiv>
+        <Unicode>Земля і Воля трудовому народові!</Unicode>
+      </TextEquiv>
+    </TextRegion>
+    <TextRegion id="kyiv1917-N04-19171027-i145-p04-r031" type="service" custom="readingOrder {index:21;} structure {type:service;} item_id {value:kyiv1917-N04-19171027-i145-p04-a012;} part_index {value:3;} continuation {value:standalone;} article_group_id {value:;}">
+      <Coords points="619,2285 989,2285 989,2309 619,2309"/>
+      <TextEquiv>
+        <Unicode>Друкарня Київського Союзу Кредитового.</Unicode>
+      </TextEquiv>
+    </TextRegion>
+  </Page>
+</PcGts>

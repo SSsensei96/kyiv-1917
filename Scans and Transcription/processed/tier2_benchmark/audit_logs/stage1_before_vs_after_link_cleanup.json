@@ -1,0 +1,32 @@
+{
+  "timestamp_utc": "2026-12-08 06:20:27Z",
+  "changes_total": 30,
+  "relinked": 19,
+  "unlinked": 11,
+  "before": {
+    "boxes": 763,
+    "ref_chars": 866842,
+    "ref_words": 117820,
+    "stage1_cer_micro": 0.076356,
+    "stage1_wer_micro": 0.132753,
+    "stage1_boxes_found_rate": 0.931848,
+    "stage1_page_chars": 1064710,
+    "stage1_extra_text_rate": 0.234138
+  },
+  "after": {
+    "boxes": 763,
+    "ref_chars": 866842,
+    "ref_words": 117820,
+    "stage1_cer_micro": 0.076356,
+    "stage1_wer_micro": 0.132753,
+    "stage1_boxes_found_rate": 0.931848,
+    "stage1_page_chars": 1064710,
+    "stage1_extra_text_rate": 0.234138
+  },
+  "delta": {
+    "stage1_cer_micro": 0.0,
+    "stage1_wer_micro": 0.0,
+    "stage1_boxes_found_rate": 0.0,
+    "stage1_extra_text_rate": 0.0
+  }
+}

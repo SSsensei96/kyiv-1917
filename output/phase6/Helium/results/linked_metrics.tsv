@@ -1,0 +1,15 @@
+﻿method	genre	support	predicted	correct	precision	recall	f1
+regex	article	340	484	295	0.6095	0.86765	0.71602
+regex	telegram	231	176	126	0.71591	0.54545	0.61916
+regex	chronicle	56	10	7	0.7	0.125	0.21212
+regex	advertisement	10	6	1	0.16667	0.1	0.125
+regex	obituary	5	0	0	NA	0.0	0.0
+regex	service	34	4	3	0.75	0.08824	0.15789
+regex	masthead	32	28	14	0.5	0.4375	0.46667
+helium	article	340	286	255	0.89161	0.75	0.8147
+helium	telegram	231	218	201	0.92202	0.87013	0.89532
+helium	chronicle	56	127	45	0.35433	0.80357	0.4918
+helium	advertisement	10	11	8	0.72727	0.8	0.7619
+helium	obituary	5	5	5	1.0	1.0	1.0
+helium	service	34	24	16	0.66667	0.47059	0.55172
+helium	masthead	32	37	23	0.62162	0.71875	0.66667

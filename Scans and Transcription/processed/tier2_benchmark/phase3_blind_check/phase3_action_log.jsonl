@@ -1,0 +1,6 @@
+{"timestamp_utc": "2026-12-08T06:26:14Z", "event": "sample_initialized", "seed": 1917, "sample_size": 35, "eligible_pool_counts": {"N01": 36, "N02": 74, "N03": 11, "N04": 27, "N05": 40, "N06": 31, "N07": 19}}
+{"timestamp_utc": "2026-12-08T07:00:47Z", "event": "handoff_exported", "package": "phase3_handoff_20261208.zip", "sha256": "9c52600993cce10accd2c68663f94d729e18bf840792a2c7aab9b87c33ea0c38", "samples": 35}
+{"timestamp_utc": "2026-12-08T07:01:00Z", "event": "handoff_exported", "package": "phase3_handoff_20261208.zip", "sha256": "904babf1b724368d6662f97cf7d0d980ed6dcad6a7d5339b4bd0a8fa8478de1b", "samples": 35}
+{"timestamp_utc": "2026-12-08T07:01:56Z", "event": "handoff_exported", "package": "phase3_handoff_20261208.zip", "sha256": "4423df0007d8dbf5342946c777e1c112c3ac097635c715cd32223e8df54648a0", "samples": 35}
+{"timestamp_utc": "2026-12-08T17:08:58Z", "event": "blind_imported", "source_file": "blind_raw_transcriptions.tsv", "source_sha256": "5f96fc294c374be95494f90917c6814f64d440e9b7d60471a55e193e6746232b", "installed_sha256": "5f96fc294c374be95494f90917c6814f64d440e9b7d60471a55e193e6746232b", "blind_annotator": "MK", "adjudicator": "curator", "samples": 35}
+{"timestamp_utc": "2026-12-08T17:10:30Z", "event": "blind_pass_locked", "sha256": "5f96fc294c374be95494f90917c6814f64d440e9b7d60471a55e193e6746232b", "boxes": 35}
