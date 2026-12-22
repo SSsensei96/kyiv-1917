@@ -1,0 +1,8 @@
+title_id	initial_ocr	initial_evidence	ocr_repair	cleaning	qualification
+N01	gemini-2.5-flash	curator account		gemini-3.7-flash	November direct modernization with 3.8 was separate. See revision log.
+N02	gemini-2.5-flash	curator account		deepseek-flash	Original OCR script lost. Surviving KM_clean.py contains this cleaning identifier.
+N03	gemini-2.5-flash	script		gemini-3.7-flash	Column-based OCR.
+N04	gemini-2.5-flash	script		gemini-2.5-flash	Column-based OCR.
+N05	gemini-2.5-flash	script	gemini-3.7-flash	gemini-3.7-flash	Selected truncated columns re-read. Exact scope unknown. Header gives initial OCR only.
+N06	gemini-3.7-flash	script		gemini-3.7-flash	Two offset passes. Use the working derivative without disagreement logs.
+N07	gemini-2.5-flash	script		gemini-3.7-flash	Column-based OCR.
