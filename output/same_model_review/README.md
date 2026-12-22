@@ -1,8 +1,8 @@
 # Slices against whole pages, same model
 
-**Collaboration note, 22 December 2026.** This is the original review memo. Use “reported initial model” in the paper. The explicit [page-ending test](check_n05.py) found 59 N05 pages in 58 issues with a missing final separator. The earlier count of 65 below could not be reproduced. Neither count establishes a minimum number of repairs. Both checks identify the same benchmark page. Use [the current draft](../manuscript/Kyiv_1917_Data_and_Methods.docx) for interpretation.
-
 22 December 2026 · Offline comparison from saved scores · 49 pages, 42 issues, 763 editorial regions
+
+**Collaboration note, 22 December 2026.** This is the original review memo. Use “reported initial model” in the paper, and [the current draft](../manuscript/Kyiv_1917_Data_and_Methods.docx) for interpretation. The N05 count below now agrees with the [page-ending test](check_n05.py).
 
 **Finding.** With the model held constant, slicing gave a local character error rate (CER) 10.99 percentage points lower than reading the whole page at once (95% interval 5.79 to 15.86). The gain comes mainly from a few dense broadsheet pages. The median page differed by 0.24 points. Slicing did not help the compact sheets as a group.
 
@@ -19,7 +19,7 @@
 
 Slice scores are the cleaned ones from `../n06_review/`, with the N06 logs removed. This replaces the "title-specific" comparison for this question, because that run read N01 with Gemini 3.8 Flash.
 
-**N05 repairs.** `patch_truncated_rabochaya.py` re-read truncated columns with Gemini 3.7 Flash and left the file headers unchanged. When it replaced the last column on a page, it also dropped the `---` line that closes the page. That line is missing on 65 of 670 N05 pages, in 59 issues, against 1 of 249 N04 pages, which had no such step. Repairs to other columns leave no trace, so 65 is a likely minimum. One benchmark page is among them, no. 165, p. 4. Removing it barely changes the result.
+**N05 repairs.** `patch_truncated_rabochaya.py` re-read truncated columns with Gemini 3.7 Flash and left the file headers unchanged. When it replaced the last column on a page, it also dropped the `---` line that closes the page. In the raw files that line is missing on 59 of 670 N05 pages, in 58 issues, against 1 of 249 N04 pages, which had no such step (`check_n05.py`, `page_endings.tsv`). An earlier version of this note said 65 pages in 59 issues. It counted the reading copy, where six pages of nos. 169 and 170 are blank because the OCR call failed. Repairs to other columns leave no trace, and a missing line alone does not prove a repair. One benchmark page is among them, no. 165, p. 4. Removing it barely changes the result.
 
 ## Results
 
