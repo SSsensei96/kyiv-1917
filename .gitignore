@@ -15,3 +15,20 @@ output/n06_review/dependencies/
 Scans and Transcription/original_scans/
 Scans and Transcription/original_texts_prereform/
 Scans and Transcription/original_language/
+/Kyiv_1917/Scans and Transcription/
+/Kyiv_1917/output/
+/Kyiv_1917/pipeline_scripts/
+/Kyiv_1917/Explore.html
+/Scans and Transcription/processed/markdown/
+/Scans and Transcription/processed/repaired_sources/
+/Scans and Transcription/processed/jsonl/
+/Scans and Transcription/processed/xml/
+/Scans and Transcription/processed/prereform/markdown/
+/Scans and Transcription/processed/prereform/xml/
+/Scans and Transcription/processed/prereform/reading_v2/slices.jsonl
+/Scans and Transcription/processed/tier2_benchmark/images/
+/Scans and Transcription/processed/tier2_benchmark/previews/
+/Scans and Transcription/processed/tier2_benchmark/phase3_blind_check/handoff/
+/output/demo_exports/
+/output/geometry_8_crops/
+/output/n06_review/diagnostics.jsonl

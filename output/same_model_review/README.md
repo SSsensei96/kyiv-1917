@@ -1,5 +1,7 @@
 # Slices against whole pages, same model
 
+**Collaboration note, 22 December 2026.** This is the original review memo. Use “reported initial model” in the paper. The explicit [page-ending test](check_n05.py) found 59 N05 pages in 58 issues with a missing final separator. The earlier count of 65 below could not be reproduced. Neither count establishes a minimum number of repairs. Both checks identify the same benchmark page. Use [the current draft](../manuscript/Kyiv_1917_Data_and_Methods.docx) for interpretation.
+
 22 December 2026 · Offline comparison from saved scores · 49 pages, 42 issues, 763 editorial regions
 
 **Finding.** With the model held constant, slicing gave a local character error rate (CER) 10.99 percentage points lower than reading the whole page at once (95% interval 5.79 to 15.86). The gain comes mainly from a few dense broadsheet pages. The median page differed by 0.24 points. Slicing did not help the compact sheets as a group.

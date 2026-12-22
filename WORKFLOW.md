@@ -44,4 +44,8 @@ The folder `output/phase6` contains review notes, the Helium classification work
 
 ## Working conventions
 
+The current report is the [Data and Methods draft](output/manuscript/Kyiv_1917_Data_and_Methods.docx). The two root-level Tier 2 review files, prior briefs and original paper reflect earlier decisions. The four traineddata files in the benchmark directory preserve the local Tesseract language resources. Cached scoring does not require an installed Tesseract executable.
+
+For a restoration test on 22 December 2026, a fresh checkout restored the twelve ZIPs, verified the 3,569 historical checksums and reproduced the same-model analysis, N05 page markers, cleaned score comparison and Helium metrics. The historical checksum manifest covers the files inside the original edition. The root checksum manifest covers the separate ZIP downloads.
+
 Preserve the 140 initial decisions and the blind-return lock. Record new adjudications separately. Keep the diagnostic contrasts, frozen artifacts, original archive and proposed corrections distinguishable. User-specific paths in working copies have been shortened where detected. GitHub access to this private workspace does not grant a public distribution licence.
